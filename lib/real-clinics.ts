@@ -73,6 +73,8 @@ const meguroMeguroku1120 = at("meguro", "目黒駅", "目黒区", "2026-11-20");
 const shinOkubo1121 = at("shin-okubo", "新大久保駅", "新宿区", "2026-11-21");
 const yoyogi1126 = at("yoyogi", "代々木駅", "渋谷区", "2026-11-26");
 const hamamatsucho1127 = at("hamamatsucho", "浜松町駅", "港区", "2026-11-27");
+const hamamatsucho1128 = at("hamamatsucho", "浜松町駅", "港区", "2026-11-28");
+const tamachi1128 = at("tamachi", "田町駅", "港区", "2026-11-28");
 
 
 export const REAL_CLINICS: Clinic[] = [
@@ -2779,6 +2781,124 @@ export const REAL_CLINICS: Clinic[] = [
       t("ortho_lingual", 1_270_500, 1_452_000, "2年〜3年", "https://maruyama-kyousei.net/price/", "ハーフリンガル1,270,500円・上下とも裏側1,452,000円。検査・診断33,000円、調整費6,600円（毎回）は別"),
       t("ortho_aligner", 1_320_000, 1_320_000, "2年〜3年", "https://maruyama-kyousei.net/price/", "検査・診断33,000円、調整費は別"),
       t("ortho_partial", 121_000, 242_000, "6か月〜10か月", "https://maruyama-kyousei.net/price/", "検査・診断33,000円、調整費6,600円（毎回）は別"),
+    ],
+  }),
+  hamamatsucho1128({
+    id: id(232), slug: "viola-dental-clinic-shiba", name: "ヴィオラデンタルクリニック",
+    address: "東京都港区芝2-2-15 芝ヒロセビル3F", walk_minutes: 7, website_url: "https://viola-dc.com/",
+    features: [],
+    catch_copy: "JR浜松町駅から徒歩7分、芝公園駅・大門駅から徒歩8分",
+    treatments: [
+      t("whitening_office", 9_000, 9_000, "1回", "https://viola-dc.com/service/", "スーパーポリリン酸ホワイトニング 1回20本"),
+      t("whitening_home", 15_000, 15_000, "記載なし", "https://viola-dc.com/service/", "トレー上下とホワイトニングジェル1か月分"),
+    ],
+  }),
+  tamachi1128({
+    id: id(233), slug: "orchid-shika-kyousei-tamachi", name: "オーキッド歯科・矯正歯科",
+    address: "東京都港区芝5-31-5 MEFULL田町4F", walk_minutes: 1, website_url: "https://odc-5.com/",
+    features: ["access", "weekend"],
+    catch_copy: "JR田町駅から徒歩1分、三田駅から徒歩1分。土日も19時まで診療（月・祝休診）",
+    treatments: [
+      t("whitening_office", 30_000, 42_000, "記載なし", "https://odc-5.com/price/", "オパールエッセンス30,000円・ティオン42,000円。1歯追加2,000〜2,500円"),
+      t("whitening_home", 25_000, 30_000, "記載なし", "https://odc-5.com/price/", "オパールエッセンス25,000円・ティオン30,000円。リフィル2,500〜4,000円"),
+      t("ortho_wire", 770_000, 990_000, "記載なし", "https://odc-5.com/price/", "成人（永久歯列）の治療費。検査・診断44,000円、リテーナー44,000円、処置料5,500円（通院ごと）は別"),
+      t("ortho_aligner", 174_000, 1_024_000, "記載なし", "https://odc-5.com/price/", "インビザライン エクスプレス片顎174,000円〜コンプリヘンシブ46枚以上1,024,000円。加速装置66,000円は別"),
+    ],
+  }),
+  tamachi1128({
+    id: id(234), slug: "miho-dental-clinic-mita", name: "三穂デンタルクリニック",
+    address: "東京都港区三田3-1-14 MA21 1F・2F", walk_minutes: 5, website_url: "https://www.mihodentalclinic.com/",
+    features: [],
+    catch_copy: "田町駅から徒歩5分、三田駅A3出口から徒歩3分",
+    treatments: [
+      t("whitening_office", 40_000, 50_000, "1回〜2回", "https://www.mihodentalclinic.com/price/", "受診料込み。1回コース40,000円・2回コース50,000円。事前に別途クリーニングが必要"),
+      t("whitening_home", 30_000, 35_000, "記載なし", "https://www.mihodentalclinic.com/price/", "受診料込み。既成トレー30,000円・個人専用トレー35,000円。薬剤追加（2本）7,000円"),
+      t("whitening_dual", 78_000, 80_000, "記載なし", "https://www.mihodentalclinic.com/price/", "受診料込み。オフィス2回コース＋ホーム（既成トレー78,000円・個人専用トレー80,000円）"),
+      t("ortho_partial", 100_000, 100_000, "記載なし", "https://www.mihodentalclinic.com/price/", "小矯正（歯のごく一部だけの移動）"),
+    ],
+  }),
+  tamachi1128({
+    id: id(235), slug: "kataoka-shika-tamachi", name: "かたおか歯科医院",
+    address: "東京都港区芝浦3-16-20 芝浦前川ビル1F", walk_minutes: 5, website_url: "https://tamachi.masakikai.com/",
+    features: ["weekend"],
+    catch_copy: "JR田町駅から徒歩5分。土曜も診療（日・祝休診）、平日は20時まで",
+    treatments: [
+      t("whitening_office", 16_500, 16_500, "記載なし", "https://tamachi.masakikai.com/whitening.html", "16,500円から"),
+      t("whitening_home", 5_500, 11_000, "記載なし", "https://tamachi.masakikai.com/whitening.html", "ホームホワイトニングセット 片顎5,500円・全顎11,000円。ジェル1本追加3,300円"),
+    ],
+  }),
+  tamachi1128({
+    id: id(236), slug: "tamachi-square-shika-kyousei", name: "田町スクエア歯科・矯正歯科",
+    address: "東京都港区芝浦3-13-11 Medical Square 芝浦 3F", walk_minutes: 4, website_url: "https://www.square-dc.jp/",
+    features: ["weekend"],
+    catch_copy: "田町駅から徒歩4分、三田駅から徒歩5分。土曜も診療（日・祝休診）",
+    treatments: [
+      t("whitening_office", 22_000, 22_000, "記載なし", "https://www.square-dc.jp/price/"),
+      t("whitening_home", 33_000, 33_000, "記載なし", "https://www.square-dc.jp/price/"),
+      t("ortho_aligner", 350_000, 792_000, "記載なし", "https://www.square-dc.jp/price/", "インビザライン エクスプレス（7枚まで）350,000円〜フル（枚数無制限）792,000円。調整料・保定装置込み。検査料22,000円、光加速装置120,000円は別"),
+    ],
+  }),
+  tamachi1128({
+    id: id(237), slug: "tamachi-mita-bee-dental", name: "田町三田ビーデンタル歯科・矯正歯科",
+    address: "東京都港区芝4-4-5 三田KMビル1階", walk_minutes: 7, website_url: "https://www.tm-beedental.com/",
+    features: [],
+    catch_copy: "田町駅から徒歩7分、三田駅から徒歩1分",
+    treatments: [
+      t("ortho_wire", 880_000, 935_000, "記載なし", "https://www.tm-beedental.com/orthodontics.html", "表側 非抜歯880,000円・抜歯935,000円。精密診断料33,000円、調整料5,500円、リテイナー22,000〜66,000円は別。ホワイトワイヤーは+55,000円"),
+      t("ortho_lingual", 1_320_000, 1_430_000, "記載なし", "https://www.tm-beedental.com/orthodontics.html", "精密診断料33,000円、調整料8,800円、リテイナーは別"),
+      t("ortho_aligner", 660_000, 770_000, "6か月〜1年半", "https://www.tm-beedental.com/orthodontics.html", "インビザライン 両顎非抜歯 モデレート660,000円・コンプリ770,000円。調整料1,100〜2,200円、精密診断料33,000円、リテイナーは別"),
+      t("ortho_partial", 165_000, 330_000, "記載なし", "https://www.tm-beedental.com/orthodontics.html", "クイックアライナー（3枚まで）165,000円、インビザライン片顎10本330,000円"),
+    ],
+  }),
+  tamachi1128({
+    id: id(238), slug: "tamachi-shibaura-shika", name: "田町芝浦歯科",
+    address: "東京都港区芝浦3-7-13", walk_minutes: 3, website_url: "https://www.tamachi-shibaura-shika.com/",
+    features: ["weekend"],
+    catch_copy: "JR田町駅から徒歩3分。土曜も診療（日曜休診）",
+    treatments: [
+      t("whitening_office", 20_570, 20_570, "記載なし", "https://www.tamachi-shibaura-shika.com/price.html", "税別18,700円に消費税10%を足した額"),
+      t("whitening_home", 36_300, 36_300, "記載なし", "https://www.tamachi-shibaura-shika.com/price.html", "税別33,000円に消費税10%を足した額"),
+      t("ortho_wire", 770_000, 880_000, "記載なし", "https://www.tamachi-shibaura-shika.com/price.html", "表側装置 一般症例770,000円・難症例880,000円。精密検査・診断38,500円、調整料5,500円（診察の都度）、リテーナー33,000円（一装置）は別"),
+      t("ortho_lingual", 990_000, 1_100_000, "記載なし", "https://www.tamachi-shibaura-shika.com/price.html", "表側の金額に裏側（舌側）装置として＋220,000円を足した額。精密検査・診断38,500円、調整料8,800円（診察の都度）、リテーナーは別"),
+      t("ortho_aligner", 550_000, 990_000, "記載なし", "https://www.tamachi-shibaura-shika.com/price.html", "インビザライン（アライナー14個まで550,000円〜難・抜歯症例990,000円）。精密検査・診断38,500円、調整料5,500円、保定装置66,000円（上下1セット）は別。キャンペーン価格は載せていません"),
+      t("ortho_partial", 220_000, 550_000, "記載なし", "https://www.tamachi-shibaura-shika.com/price.html", "インハウスアライナー220,000〜330,000円、インビザライン550,000円（追加アライナー1回含む）"),
+    ],
+  }),
+  tamachi1128({
+    id: id(239), slug: "reflet-kyousei-shika", name: "ルフレ矯正歯科クリニック",
+    address: "東京都港区芝5-29-20 クロスオフィス三田1F", walk_minutes: 5, website_url: "https://www.reflet-ortho.com/",
+    features: ["weekend"],
+    catch_copy: "JR田町駅から徒歩5分、三田駅から徒歩3分。土曜も診療（木・日・祝休診）。初診相談は無料",
+    treatments: [
+      t("ortho_wire", 748_000, 913_000, "記載なし", "https://www.reflet-ortho.com/price", "成人矯正 表側の装置（透明装置）。検査・診断44,000円、調整料3,300〜5,500円は別。保定装置の料金は記載なし"),
+      t("ortho_lingual", 1_045_000, 1_463_000, "記載なし", "https://www.reflet-ortho.com/price", "ハーフリンガル1,045,000〜1,210,000円・フルリンガル1,298,000〜1,463,000円。検査・診断44,000円、調整料5,500円は別"),
+    ],
+  }),
+  tamachi1128({
+    id: id(240), slug: "tamachi-shibaura-odanaka-shika", name: "田町芝浦おだなか歯科クリニック",
+    address: "東京都港区芝浦1-14-7 Solea1階", walk_minutes: 6, website_url: "https://tamachi-shibaura-odanaka-dc.com/",
+    features: ["weekend"],
+    catch_copy: "JR田町駅から徒歩6分。土曜も診療（日・祝休診）",
+    treatments: [
+      t("whitening_office", 38_500, 38_500, "記載なし", "https://www.tamachi-shibaura-odanaka-dc.com/services/", "半年以内の2回目19,800円"),
+      t("whitening_home", 33_000, 33_000, "記載なし", "https://www.tamachi-shibaura-odanaka-dc.com/services/", "ホワイトニングジェル2本付き"),
+      t("whitening_dual", 66_000, 66_000, "記載なし", "https://www.tamachi-shibaura-odanaka-dc.com/services/", "オフィス＋ホーム"),
+      t("ortho_wire", 880_000, 880_000, "記載なし", "https://www.tamachi-shibaura-odanaka-dc.com/orthodontics", "永久歯列期880,000円〜。検査・診断料38,500円〜、処置料5,500円〜は別。審美加算 上のみ＋110,000円〜・上下＋165,000円〜"),
+      t("ortho_aligner", 473_000, 990_000, "記載なし", "https://www.tamachi-shibaura-odanaka-dc.com/services/", "インビザライン。資料・診断38,500円は別"),
+    ],
+  }),
+  tamachi1128({
+    id: id(241), slug: "yamanote-dental-office-tamachi-mita", name: "山の手デンタルオフィス田町三田",
+    address: "東京都港区芝4-12-1 グランシャリオ1F", walk_minutes: 3, website_url: "https://www.yamanotedent.com/",
+    features: ["weekend"],
+    catch_copy: "田町駅西口（三田口）から徒歩3分。土日も診療（祝日休診）",
+    treatments: [
+      t("whitening_office", 10_000, 10_000, "1回", "https://www.yamanotedent.com/price/"),
+      t("whitening_home", 20_000, 20_000, "記載なし", "https://www.yamanotedent.com/price/", "トレー込み"),
+      t("whitening_dual", 25_000, 25_000, "記載なし", "https://www.yamanotedent.com/price/", "ホーム＋オフィス"),
+      t("ortho_wire", 900_000, 1_000_000, "記載なし", "https://www.yamanotedent.com/price/", "メタルブラケット900,000円・セラミックブラケット1,000,000円（通常価格。期間限定の10周年価格は載せていません）。検査・診断30,000円、処置料5,000円（毎回）は別"),
+      t("ortho_aligner", 900_000, 900_000, "記載なし", "https://www.yamanotedent.com/price/", "インビザライン（通常価格）。検査・診断20,000円、処置料5,000円（毎回）は別"),
+      t("ortho_partial", 100_000, 500_000, "記載なし", "https://www.yamanotedent.com/price/", "限局矯正（部分矯正）"),
     ],
   }),
 ];
