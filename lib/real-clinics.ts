@@ -75,6 +75,7 @@ const yoyogi1126 = at("yoyogi", "代々木駅", "渋谷区", "2026-11-26");
 const hamamatsucho1127 = at("hamamatsucho", "浜松町駅", "港区", "2026-11-27");
 const hamamatsucho1128 = at("hamamatsucho", "浜松町駅", "港区", "2026-11-28");
 const tamachi1128 = at("tamachi", "田町駅", "港区", "2026-11-28");
+const tamachi1129 = at("tamachi", "田町駅", "港区", "2026-11-29");
 
 
 export const REAL_CLINICS: Clinic[] = [
@@ -2899,6 +2900,39 @@ export const REAL_CLINICS: Clinic[] = [
       t("ortho_wire", 900_000, 1_000_000, "記載なし", "https://www.yamanotedent.com/price/", "メタルブラケット900,000円・セラミックブラケット1,000,000円（通常価格。期間限定の10周年価格は載せていません）。検査・診断30,000円、処置料5,000円（毎回）は別"),
       t("ortho_aligner", 900_000, 900_000, "記載なし", "https://www.yamanotedent.com/price/", "インビザライン（通常価格）。検査・診断20,000円、処置料5,000円（毎回）は別"),
       t("ortho_partial", 100_000, 500_000, "記載なし", "https://www.yamanotedent.com/price/", "限局矯正（部分矯正）"),
+    ],
+  }),
+  tamachi1129({
+    id: id(242), slug: "tamachi-dental-office", name: "田町デンタルオフィス",
+    address: "東京都港区芝浦3-4-1 グランパークプラザ棟1F", walk_minutes: 5, website_url: "https://tamachi-dental.com/",
+    features: [],
+    catch_copy: "JR田町駅から徒歩5分、三田駅から徒歩7分",
+    treatments: [
+      t("whitening_office", 44_000, 44_000, "15分×3回", "https://tamachi-dental.com/price/"),
+      t("whitening_home", 38_500, 38_500, "記載なし", "https://tamachi-dental.com/price/", "上下顎マウスピース＋薬剤6本。薬剤追加（2本）7,700円"),
+      t("ortho_wire", 825_000, 935_000, "記載なし", "https://tamachi-dental.com/price/", "成人矯正 メタル825,000円・クリア935,000円。検査料22,000円、診断料22,000円、頭部レントゲン11,000円、調整料5,500円（毎診療時）、保定装置11,000〜16,500円（片顎）は別"),
+      t("ortho_partial", 440_000, 440_000, "記載なし", "https://tamachi-dental.com/price/", "440,000円〜。検査料・診断料・調整料・保定装置は別"),
+    ],
+  }),
+  tamachi1129({
+    id: id(243), slug: "honda-shika-tamachi", name: "ほんだ歯科クリニック田町",
+    address: "東京都港区芝浦3-13-16 1F", walk_minutes: 3, website_url: "https://honda-tamachi-dc.jp/",
+    features: [],
+    catch_copy: "JR田町駅東口から徒歩3分、三田駅から徒歩4分",
+    treatments: [
+      t("whitening_office", 35_000, 35_000, "記載なし", "https://honda-tamachi-dc.jp/medical/medical02.html", `${NO_TAX}。事前のクリーニング・問診・エナメルコーティング込み`),
+      t("whitening_home", 30_000, 30_000, "記載なし", "https://honda-tamachi-dc.jp/medical/medical02.html", `${NO_TAX}。初回費用`),
+    ],
+  }),
+  tamachi1129({
+    id: id(244), slug: "purerio-shika-tamachi-mita", name: "ピュアリオ歯科・矯正歯科 田町三田院",
+    address: "東京都港区芝5-14-14 ビジデンス三慶3F", walk_minutes: 4, website_url: "https://purerio.tokyo/",
+    features: ["weekend"],
+    catch_copy: "JR田町駅三田口（西口）から徒歩4分、三田駅から徒歩3分。土日祝も診療（月・木休診）",
+    treatments: [
+      t("whitening_office", 39_800, 39_800, "記載なし", "https://purerio.tokyo/fee/", "料金表の（税込）表記の額。同じページに「料金はすべて税別表記」との記載もあります"),
+      t("whitening_home", 33_000, 33_000, "記載なし", "https://purerio.tokyo/fee/", "料金表の（税込）表記の額。同じページに「料金はすべて税別表記」との記載もあります"),
+      t("ortho_aligner", 176_000, 1_200_000, "記載なし", "https://purerio.tokyo/fee/", "マウスピース矯正 枚数管理型176,000〜1,056,000円、MINATOメソッド770,000〜1,200,000円（いずれも税込表記の額）。治療計画・シミュレーション費用71,500円（枚数管理型）または93,500円（MINATOメソッド）、保定装置33,000円（上下）は別。調整料・保定管理料は無料。公式サイト予約限定の価格やモニター割は載せていません"),
     ],
   }),
 ];
