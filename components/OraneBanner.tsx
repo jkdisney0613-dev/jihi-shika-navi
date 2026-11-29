@@ -11,18 +11,16 @@ export default function OraneBanner({ placement }: { placement: string }) {
       href={href}
       target="_blank"
       rel="noopener"
-      className="group flex items-center gap-4 rounded-3xl border border-[#F1DCC4] bg-gradient-to-r from-[#FFF4E6] to-[#FDF9F1] py-3 pl-3 pr-5 no-underline transition hover:from-[#FFEBD6] hover:to-[#FBF3E6]"
+      className="group flex items-center gap-4 rounded-3xl border border-[#DCE8D2] bg-[#FBFCF7] py-3 pl-4 pr-6 no-underline transition hover:bg-[#F1F7EC] sm:rounded-full"
     >
       {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img src="/puukun/happy.webp" alt="ぷーくん" width={143} height={192} loading="lazy" className="h-20 w-auto flex-none" />
-      <span className="min-w-0 flex-1">
-        <span className="inline-block rounded-full bg-[#B9542A] px-3 py-0.5 text-xs font-bold text-white">口臭セルフチェック</span>
-        <span className="mt-1 block text-lg font-bold leading-snug text-[#7A3F16]">息のにおい、<br className="sm:hidden" />気になっていませんか？</span>
-        <span className="block text-sm leading-relaxed text-[#5A4A3C]">
-          舌の写真から口臭リスクを約30秒でチェックできる「Orane」へ
-        </span>
+      <img src="/puukun/happy.webp" alt="ぷーくん" width={143} height={192} loading="lazy" className="h-16 w-auto flex-none" />
+      <span className="min-w-0 flex-1 border-l border-[#C9DDBC] pl-4">
+        <span className="inline-block rounded-full bg-[#2F5B3A] px-3 py-0.5 text-xs font-bold text-white">口臭セルフチェック</span>
+        <span className="mt-1 block text-lg font-bold leading-snug text-[#2F6B3A]">息のにおい、<br className="sm:hidden" />気になりませんか？</span>
+        <span className="block text-sm text-[#3F4A3A]">舌の写真から口臭リスクを約30秒でチェックできる「Orane」へ</span>
       </span>
-      <ArrowRight className="h-6 w-6 flex-none text-[#B9542A] transition group-hover:translate-x-0.5" />
+      <ArrowRight className="h-6 w-6 flex-none text-[#2F6B3A] transition group-hover:translate-x-0.5" />
     </a>
   );
 }
