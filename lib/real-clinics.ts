@@ -76,6 +76,9 @@ const hamamatsucho1127 = at("hamamatsucho", "浜松町駅", "港区", "2026-11-2
 const hamamatsucho1128 = at("hamamatsucho", "浜松町駅", "港区", "2026-11-28");
 const tamachi1128 = at("tamachi", "田町駅", "港区", "2026-11-28");
 const tamachi1129 = at("tamachi", "田町駅", "港区", "2026-11-29");
+const tamachi1130 = at("tamachi", "田町駅", "港区", "2026-11-30");
+const nippori1130 = at("nippori", "日暮里駅", "荒川区", "2026-11-30");
+const nishiNippori1130 = at("nishi-nippori", "西日暮里駅", "荒川区", "2026-11-30");
 
 
 export const REAL_CLINICS: Clinic[] = [
@@ -2933,6 +2936,95 @@ export const REAL_CLINICS: Clinic[] = [
       t("whitening_office", 39_800, 39_800, "記載なし", "https://purerio.tokyo/fee/", "料金表の（税込）表記の額。同じページに「料金はすべて税別表記」との記載もあります"),
       t("whitening_home", 33_000, 33_000, "記載なし", "https://purerio.tokyo/fee/", "料金表の（税込）表記の額。同じページに「料金はすべて税別表記」との記載もあります"),
       t("ortho_aligner", 176_000, 1_200_000, "記載なし", "https://purerio.tokyo/fee/", "マウスピース矯正 枚数管理型176,000〜1,056,000円、MINATOメソッド770,000〜1,200,000円（いずれも税込表記の額）。治療計画・シミュレーション費用71,500円（枚数管理型）または93,500円（MINATOメソッド）、保定装置33,000円（上下）は別。調整料・保定管理料は無料。公式サイト予約限定の価格やモニター割は載せていません"),
+    ],
+  }),
+  tamachi1130({
+    id: id(245), slug: "ks-shika-tamachi", name: "K's歯科クリニック",
+    address: "東京都港区芝5-13-13 サダカタビル2F", walk_minutes: 6, website_url: "https://www.ks-dental.jp/",
+    features: [],
+    catch_copy: "JR田町駅から徒歩6分、三田駅から徒歩5分。土曜も診療（水・日・祝休診）",
+    treatments: [
+      t("whitening_office", 19_900, 25_400, "10分×1回", "https://www.ks-dental.jp/price", "オフィスホワイトニング プロ（前歯12本）19,900円・プロプラス25,400円"),
+      t("whitening_home", 19_900, 19_900, "記載なし", "https://www.ks-dental.jp/price", "スターターキット（マウストレー＋ジェル1週間分）。追加ジェル1,980円〜"),
+      t("ortho_wire", 440_000, 440_000, "記載なし", "https://www.ks-dental.jp/correct", "本格矯正治療440,000円〜。セラミックブラケットの場合55,000円。保定装置の料金は記載なし。部分矯正はページ内で金額が食い違うため載せていません"),
+    ],
+  }),
+  nippori1130({
+    id: id(246), slug: "nagao-shika-nippori", name: "長尾歯科クリニック日暮里",
+    address: "東京都荒川区東日暮里6-60-6 アピス日暮里1F", walk_minutes: 3, website_url: "https://nagaodental.jp/",
+    features: [],
+    catch_copy: "日暮里駅東口・南改札から徒歩3分。土曜も診療（木・日・祝休診）",
+    treatments: [
+      t("whitening_office", 22_000, 22_000, "60分×1回", "https://nagaodental.jp/price.html"),
+      t("whitening_home", 30_800, 30_800, "約1か月分", "https://nagaodental.jp/price.html", "マウスピース・ケース、薬剤4本込み"),
+      t("whitening_dual", 49_500, 49_500, "記載なし", "https://nagaodental.jp/price.html", "オフィス＋ホーム"),
+      t("ortho_wire", 880_000, 880_000, "記載なし", "https://nagaodental.jp/price.html", "表側ワイヤー矯正（白）。診査診断55,000円、調整料6,600円、検診・経過観察料3,300円は別"),
+      t("ortho_lingual", 1_485_000, 1_485_000, "記載なし", "https://nagaodental.jp/price.html", "診査診断55,000円、調整料6,600円は別"),
+      t("ortho_partial", 330_000, 330_000, "記載なし", "https://nagaodental.jp/price.html", "MTM（部分矯正）。診査診断55,000円、調整料6,600円は別"),
+    ],
+  }),
+  nippori1130({
+    id: id(247), slug: "nippori-ekimae-dental", name: "日暮里駅前デンタルクリニック",
+    address: "東京都荒川区西日暮里2-19-4 たちばなビル7F", walk_minutes: 1, website_url: "https://www.nippori-station-dental.com/",
+    features: ["weekend"],
+    catch_copy: "JR日暮里駅から徒歩10秒。土日も診療（祝日休診）",
+    treatments: [
+      t("whitening_office", 55_000, 55_000, "記載なし", "https://www.nippori-station-dental.com/price/"),
+      t("whitening_home", 44_000, 44_000, "記載なし", "https://www.nippori-station-dental.com/price/", "ホワイトニングセット。ジェル追加1本3,300円"),
+      t("ortho_wire", 1_100_000, 1_100_000, "記載なし", "https://www.nippori-station-dental.com/price/", "全顎矯正（ワイヤー）。診断料は無料相談。調整料・保定装置の記載なし"),
+      t("ortho_lingual", 1_650_000, 2_200_000, "記載なし", "https://www.nippori-station-dental.com/price/"),
+      t("ortho_aligner", 990_000, 1_100_000, "記載なし", "https://www.nippori-station-dental.com/price/", "クリアコレクト990,000円・インビザライン1,100,000円"),
+      t("ortho_partial", 495_000, 495_000, "記載なし", "https://www.nippori-station-dental.com/price/"),
+    ],
+  }),
+  nippori1130({
+    id: id(248), slug: "nippori-jin-dental", name: "日暮里じんデンタルクリニック・小児歯科・矯正歯科",
+    address: "東京都荒川区東日暮里5-17-12 国際理容協会ビル1F", walk_minutes: 5, website_url: "https://www.jin-dental.net/",
+    features: [],
+    catch_copy: "JR日暮里駅から徒歩5分。土曜も診療（水・日・祝休診）",
+    treatments: [
+      t("whitening_home", 54_000, 54_000, "記載なし", "https://www.jin-dental.net/flow/", "上下5-5。追加薬剤8,800円"),
+      t("ortho_aligner", 513_800, 920_400, "記載なし", "https://www.jin-dental.net/flow/", "インビザライン ライト513,800円・モデレート576,000円・フル920,400円（通常価格。モニター価格は載せていません）。クリンチェック16,500円、調整費（月4,400円〜5,500円、ページにより異なる）は別"),
+      t("ortho_partial", 110_000, 110_000, "記載なし", "https://www.jin-dental.net/flow/", "110,000円〜。矯正分析カウンセリング16,500円は別"),
+    ],
+  }),
+  nishiNippori1130({
+    id: id(249), slug: "nishinippori-shika-eiseikai", name: "西日暮里歯科クリニック",
+    address: "東京都荒川区西日暮里5-34-3 ムツミビル2F", walk_minutes: 1, website_url: "https://www.eiseikai-ortho.com/",
+    features: ["weekend"],
+    catch_copy: "JR西日暮里駅から徒歩30秒。土日も診療（祝日休診）",
+    treatments: [
+      t("ortho_wire", 1_034_000, 1_034_000, "記載なし", "https://www.eiseikai-ortho.com/cost/", "表側ワイヤー フル矯正。調整費・保定装置代込み。検査・診断44,000円は別"),
+      t("ortho_aligner", 660_000, 1_034_000, "記載なし", "https://www.eiseikai-ortho.com/cost/", "インビザライン モデレート660,000円・全顎1,034,000円。調整費・保定装置代込み。検査・診断44,000円は別"),
+      t("ortho_partial", 165_000, 660_000, "記載なし", "https://www.eiseikai-ortho.com/cost/", "ワイヤー部分矯正。調整費・保定装置代込み。検査・診断44,000円は別"),
+    ],
+  }),
+  nishiNippori1130({
+    id: id(250), slug: "nishinippori-ekimae-dental", name: "西日暮里駅前デンタルクリニック",
+    address: "東京都荒川区西日暮里3-6-15 北條ビル1F", walk_minutes: 1, website_url: "https://nishi-nippori-station-dental.com/",
+    features: [],
+    catch_copy: "JR西日暮里駅から徒歩1分",
+    treatments: [
+      t("whitening_office", 55_000, 55_000, "記載なし", "https://nishi-nippori-station-dental.com/price/"),
+      t("whitening_home", 44_000, 44_000, "記載なし", "https://nishi-nippori-station-dental.com/price/", "ホワイトニングセット。ジェル追加1本3,300円"),
+      t("ortho_wire", 1_100_000, 1_100_000, "記載なし", "https://nishi-nippori-station-dental.com/price/", "全顎矯正（ワイヤー）。診断料は無料相談。調整料・保定装置の記載なし"),
+      t("ortho_lingual", 1_650_000, 2_200_000, "記載なし", "https://nishi-nippori-station-dental.com/price/"),
+      t("ortho_aligner", 990_000, 1_100_000, "記載なし", "https://nishi-nippori-station-dental.com/price/", "クリアコレクト990,000円・インビザライン1,100,000円"),
+      t("ortho_partial", 495_000, 495_000, "記載なし", "https://nishi-nippori-station-dental.com/price/"),
+    ],
+  }),
+  nishiNippori1130({
+    id: id(251), slug: "nishinippori-hayashi-shika", name: "西日暮里はやし歯科",
+    address: "東京都荒川区西日暮里1-37-2", walk_minutes: 7, website_url: "https://www.hdc8148.com/",
+    features: [],
+    catch_copy: "JR西日暮里駅から徒歩7分。土曜も診療（木・日・祝休診）",
+    treatments: [
+      t("whitening_office", 56_700, 56_700, "約1時間×1回", "https://www.hdc8148.com/treatment/whitening.html"),
+      t("whitening_home", 35_200, 35_200, "記載なし", "https://www.hdc8148.com/treatment/whitening.html", "35,200円〜"),
+      t("whitening_dual", 70_000, 70_000, "記載なし", "https://www.hdc8148.com/treatment/whitening.html"),
+      t("ortho_wire", 808_500, 808_500, "記載なし", "https://www.hdc8148.com/treatment/ortho.html", "本格矯正（成人矯正）。検査料38,500円、処置料5,500円（毎月の来院時）は別"),
+      t("ortho_aligner", 935_000, 1_210_000, "記載なし", "https://www.hdc8148.com/treatment/ortho.html", "インビザライン。検査料38,500円、処置料5,500円（毎月の来院時）は別。アソアライナーは片顎385,000円〜"),
+      t("ortho_partial", 110_000, 110_000, "記載なし", "https://www.hdc8148.com/treatment/ortho.html", "110,000円〜。検査料38,500円、処置料5,500円（毎月の来院時）は別"),
     ],
   }),
 ];
