@@ -4,11 +4,9 @@ import { ArrowRight } from "@/components/LineIcons";
 
 const ORANE_URL = "https://oralcare-platform.pages.dev/";
 
-// withButton … バナーの下に、比較サイトの緑のボタンと同じ形の青いボタンを付ける（トップページ用。ボタンからの流入は utm_content に -button を付けて区別）
-export default function OraneBanner({ placement, withButton = false }: { placement: string; withButton?: boolean }) {
-  const link = (content: string) => `${ORANE_URL}?utm_source=jihi-shika-navi&utm_medium=banner&utm_content=${encodeURIComponent(content)}`;
-  const href = link(placement);
-  const banner = (
+export default function OraneBanner({ placement }: { placement: string }) {
+  const href = `${ORANE_URL}?utm_source=jihi-shika-navi&utm_medium=banner&utm_content=${encodeURIComponent(placement)}`;
+  return (
     <a
       href={href}
       target="_blank"
@@ -24,21 +22,5 @@ export default function OraneBanner({ placement, withButton = false }: { placeme
       </span>
       <ArrowRight className="h-6 w-6 flex-none text-[#4A86E8] transition group-hover:translate-x-0.5" />
     </a>
-  );
-  if (!withButton) return banner;
-  return (
-    <>
-      {banner}
-      <a
-        href={link(`${placement}-button`)}
-        target="_blank"
-        rel="noopener"
-        className="mx-auto mt-6 flex w-full max-w-sm items-center justify-center gap-2 rounded-full bg-[#4A86E8] py-4 text-lg font-bold text-white no-underline shadow-[0_4px_0_#2F62B8] transition hover:bg-[#3D76D6]"
-      >
-        息のにおいをチェックしてみる
-        <ArrowRight className="h-5 w-5" />
-      </a>
-      <p className="mt-2 text-center text-xs text-[#7A8473]">無料。舌の写真を1枚撮るだけです（Orane が開きます）。</p>
-    </>
   );
 }

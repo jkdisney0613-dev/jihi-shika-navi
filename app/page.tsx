@@ -52,7 +52,7 @@ export default function Home() {
         </Link>
         <p className="mt-2 text-center text-xs text-[#7A8473]">無料・登録不要。ホワイトニングか矯正を選ぶだけです。</p>
         <div className="mt-12">
-          <OraneBanner placement="top" withButton />
+          <OraneBanner placement="top" />
         </div>
       </div>
       </section>
