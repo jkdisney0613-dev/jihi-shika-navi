@@ -46,23 +46,13 @@ export default function Home() {
             </li>
           ))}
         </ol>
-        <Link href="/start" className="mt-10 flex items-center gap-4 rounded-3xl border sm:rounded-full border-[#DCE8D2] bg-[#EAF3E3] py-3 pl-4 pr-6 transition hover:bg-[#E0EED6]">
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/beaver/hi.png" alt="ビーバー" width={64} height={66} className="h-16 w-auto flex-none" />
-          <span className="min-w-0 flex-1 border-l border-[#C9DDBC] pl-4">
-            <span className="inline-block rounded-full bg-[#2F5B3A] px-3 py-0.5 text-xs font-bold text-white">ひとことで言うなら</span>
-            <span className="mt-1 block text-xl font-bold text-[#2F6B3A]">無料・登録不要。</span>
-            <span className="block text-sm text-[#3F4A3A]">自費の歯科治療を、払う前に比べて、聞ける場所です。</span>
-          </span>
-          <ArrowRight className="h-6 w-6 flex-none text-[#2F6B3A]" />
-        </Link>
-        <Link href="/start" className="mx-auto mt-6 flex w-full max-w-sm items-center justify-center gap-2 rounded-full bg-[#2F6B3A] py-4 text-lg font-bold text-white shadow-[0_4px_0_#1F4A27] transition hover:bg-[#275A31]">
+        <Link href="/start" className="mx-auto mt-10 flex w-full max-w-sm items-center justify-center gap-2 rounded-full bg-[#2F6B3A] py-4 text-lg font-bold text-white shadow-[0_4px_0_#1F4A27] transition hover:bg-[#275A31]">
           料金と医院をくらべてみる
           <ArrowRight className="h-5 w-5" />
         </Link>
         <p className="mt-2 text-center text-xs text-[#7A8473]">無料・登録不要。ホワイトニングか矯正を選ぶだけです。</p>
         <div className="mt-12">
-          <OraneBanner placement="top" />
+          <OraneBanner placement="top" withButton />
         </div>
       </div>
       </section>
