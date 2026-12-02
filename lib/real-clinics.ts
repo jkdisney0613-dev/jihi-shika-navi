@@ -83,6 +83,8 @@ const nippori1201 = at("nippori", "日暮里駅", "荒川区", "2026-12-01");
 const nishiNippori1201 = at("nishi-nippori", "西日暮里駅", "荒川区", "2026-12-01");
 const kanda1201 = at("kanda", "神田駅", "千代田区", "2026-12-01");
 const kandaChuo1201 = at("kanda", "神田駅", "中央区", "2026-12-01");
+const kanda1202 = at("kanda", "神田駅", "千代田区", "2026-12-02");
+const okachimachi1202 = at("okachimachi", "御徒町駅", "台東区", "2026-12-02");
 
 
 export const REAL_CLINICS: Clinic[] = [
@@ -3136,6 +3138,81 @@ export const REAL_CLINICS: Clinic[] = [
       t("ortho_lingual", 1_000_000, 1_000_000, "記載なし", "https://yamamoto8148.com/fee/", "矯正（舌側）。矯正調整料5,000円/毎月は別"),
       t("ortho_aligner", 1_000_000, 1_200_000, "記載なし", "https://yamamoto8148.com/fee/", "インビザライン 全顎矯正。矯正調整料5,000円/毎月は別"),
       t("ortho_partial", 200_000, 400_000, "記載なし", "https://yamamoto8148.com/fee/", "インビザライン 部分矯正（上顎か下顎のみ200,000円〜300,000円・上下400,000円）。矯正調整料5,000円/毎月は別"),
+    ],
+  }),
+  kanda1202({
+    id: id(261), slug: "kanda-chika-dental", name: "ちかデンタルクリニック",
+    address: "東京都千代田区内神田2-10-8 ワイ・ワークスビル2F", walk_minutes: 3, website_url: "https://www.chika-dc.com/",
+    features: ["access"],
+    catch_copy: "JR神田駅西口から徒歩3分。平日19時30分まで診療（土・日・祝休診）",
+    treatments: [
+      t("whitening_office", 12_000, 12_000, "記載なし", "https://www.chika-dc.com/price/", NO_TAX),
+      t("whitening_home", 16_000, 16_000, "記載なし", "https://www.chika-dc.com/price/", `ティオンホーム（スターターキット・トレー作製料込み）。追加ホワイトニング材（2本入り）6,600円。${NO_TAX}`),
+    ],
+  }),
+  kanda1202({
+    id: id(262), slug: "kanda-fukushima-shika", name: "神田ふくしま歯科",
+    address: "東京都千代田区神田鍛冶町3-2 6F", walk_minutes: 1, website_url: "https://www.kanda-fukushima-sika.com/",
+    features: ["access"],
+    catch_copy: "JR神田駅北口から徒歩1分",
+    treatments: [
+      t("ortho_wire", 547_800, 657_800, "記載なし", "https://www.kanda-fukushima-sika.com/歯列矯正/料金/", "スタンダード全顎（表側）547,800円・審美矯正（全顎）657,800円。装置代・月々の調整料・保定装置代を含む総額と記載。検査・診断料33,000円は別（税込）"),
+      t("ortho_partial", 165_000, 330_000, "記載なし", "https://www.kanda-fukushima-sika.com/歯列矯正/料金/", "前歯のみ上下 スタンダード165,000円・審美220,000円、片顎 スタンダード275,000円・審美330,000円（税込）。検査・診断料16,500円は別"),
+    ],
+  }),
+  okachimachi1202({
+    id: id(263), slug: "okachimachi-bino-shika", name: "BINO御徒町歯科クリニック",
+    address: "東京都台東区上野3-21-5 BINO御徒町2F", walk_minutes: 1, website_url: "https://bino-dc.jp/",
+    features: ["access", "weekend"],
+    catch_copy: "JR御徒町駅南口から徒歩1分。年中無休で診療（年末年始を除く）",
+    treatments: [
+      t("whitening_office", 25_000, 40_000, "1〜2回", "https://bino-dc.jp/price/", "1回目25,000円・2回セット40,000円（税込）。自由診療のみの場合は初診料5,500円・再診料1,100円が別"),
+      t("whitening_home", 28_000, 28_000, "記載なし", "https://bino-dc.jp/price/", "ジェル2つ付（税込）"),
+      t("whitening_dual", 60_000, 60_000, "記載なし", "https://bino-dc.jp/price/", "オフィス2回＋ホーム（税込）"),
+      t("ortho_wire", 880_000, 880_000, "記載なし", "https://bino-dc.jp/price/", "成人ワイヤー矯正 880,000円〜（税込）。相談無料"),
+      t("ortho_partial", 330_000, 418_000, "記載なし", "https://bino-dc.jp/price/", "インビザラインGO 片顎330,000円・上下418,000円（税込）。診断料（クリンチェック）22,000円、リテーナー33,000円〜は別"),
+    ],
+  }),
+  okachimachi1202({
+    id: id(264), slug: "okachimachi-park-shika", name: "御徒町パーク歯科クリニック",
+    address: "東京都台東区台東4-7-5", walk_minutes: 4, website_url: "https://www.okachimachipark-shika.jp/",
+    features: ["access", "weekend"],
+    catch_copy: "JR御徒町駅南口から徒歩4分。平日20時10分まで・土日も診療（祝日休診）",
+    treatments: [
+      t("whitening_office", 44_000, 44_000, "記載なし", "https://www.okachimachipark-shika.jp/treatment/cosmetic-whitening.html", "税込"),
+      t("whitening_home", 33_000, 33_000, "記載なし", "https://www.okachimachipark-shika.jp/treatment/cosmetic-whitening.html", "税込。追加薬剤2本セット2,200円"),
+      t("whitening_dual", 66_000, 66_000, "記載なし", "https://www.okachimachipark-shika.jp/treatment/cosmetic-whitening.html", "税込"),
+    ],
+  }),
+  okachimachi1202({
+    id: id(265), slug: "okachimachi-matsubara-shika", name: "松原歯科クリニック",
+    address: "東京都台東区元浅草1-17-1", walk_minutes: 10, website_url: "https://matsubara-dc.com/",
+    features: ["weekend"],
+    catch_copy: "JR御徒町駅から徒歩10分・新御徒町駅から徒歩3分。土曜も診療（日・祝休診）",
+    treatments: [
+      t("whitening_office", 19_800, 82_500, "1〜5回", "https://matsubara-dc.com/menu/whitening/", "1回19,800円・2回36,000円・3回51,000円・5回82,500円（税込）"),
+    ],
+  }),
+  okachimachi1202({
+    id: id(266), slug: "ueno-okachimachi-dental", name: "上野御徒町デンタルクリニック",
+    address: "東京都台東区上野3-20-8 小島ビル7階", walk_minutes: 2, website_url: "https://www.uo-dc.com/",
+    features: ["access"],
+    catch_copy: "JR御徒町駅南口から徒歩2分。平日19時まで診療（木・土・日・祝休診）",
+    treatments: [
+      t("whitening_office", 10_000, 20_000, "記載なし", "https://www.uo-dc.com/fee/index.html", "片顎（前歯6本）10,000円・上下（前歯12本）20,000円（税込）"),
+      t("whitening_home", 15_000, 30_000, "記載なし", "https://www.uo-dc.com/fee/index.html", "上か下（ジェル2本付）15,000円・上下（ジェル4本付）30,000円（税込）"),
+      t("ortho_wire", 715_000, 880_000, "記載なし", "https://www.uo-dc.com/fee/index.html", "成人基本矯正料 メタル715,000円〜・セラミック880,000円〜（税込）。検査・診断料33,000円、基本処置料5,500円（月1回）、保定観察料3,300円は別"),
+    ],
+  }),
+  okachimachi1202({
+    id: id(267), slug: "matsuzakaya-dental-ueno", name: "マツザカヤデンタルクリニック",
+    address: "東京都台東区上野3-29-5 松坂屋上野店8F", walk_minutes: 2, website_url: "https://www.matsuzakaya-dental.com/",
+    features: ["access", "weekend"],
+    catch_copy: "JR御徒町駅から徒歩2分。土日・祝日も診療（1月1日・2日のみ休診）",
+    treatments: [
+      t("whitening_office", 10_000, 20_000, "記載なし", "https://www.matsuzakaya-dental.com/fee/index.html", "片顎（前歯6本）10,000円・上下（前歯12本）20,000円（税込）"),
+      t("whitening_home", 15_000, 30_000, "記載なし", "https://www.matsuzakaya-dental.com/fee/index.html", "上か下（ジェル2本付）15,000円・上下（ジェル4本付）30,000円（税込）"),
+      t("ortho_wire", 715_000, 880_000, "記載なし", "https://www.matsuzakaya-dental.com/fee/index.html", "成人基本矯正料 メタル715,000円〜・セラミック880,000円〜（税込）。検査・診断料33,000円、基本処置料5,500円（月1回）、保定観察料3,300円は別"),
     ],
   }),
 ];
