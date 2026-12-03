@@ -85,6 +85,7 @@ const kanda1201 = at("kanda", "神田駅", "千代田区", "2026-12-01");
 const kandaChuo1201 = at("kanda", "神田駅", "中央区", "2026-12-01");
 const kanda1202 = at("kanda", "神田駅", "千代田区", "2026-12-02");
 const okachimachi1202 = at("okachimachi", "御徒町駅", "台東区", "2026-12-02");
+const otsuka1203 = at("otsuka", "大塚駅", "豊島区", "2026-12-03");
 
 
 export const REAL_CLINICS: Clinic[] = [
@@ -3213,6 +3214,67 @@ export const REAL_CLINICS: Clinic[] = [
       t("whitening_office", 10_000, 20_000, "記載なし", "https://www.matsuzakaya-dental.com/fee/index.html", "片顎（前歯6本）10,000円・上下（前歯12本）20,000円（税込）"),
       t("whitening_home", 15_000, 30_000, "記載なし", "https://www.matsuzakaya-dental.com/fee/index.html", "上か下（ジェル2本付）15,000円・上下（ジェル4本付）30,000円（税込）"),
       t("ortho_wire", 715_000, 880_000, "記載なし", "https://www.matsuzakaya-dental.com/fee/index.html", "成人基本矯正料 メタル715,000円〜・セラミック880,000円〜（税込）。検査・診断料33,000円、基本処置料5,500円（月1回）、保定観察料3,300円は別"),
+    ],
+  }),
+  otsuka1203({
+    id: id(268), slug: "otsuka-carna-shika", name: "大塚CARNA歯科 矯正歯科",
+    address: "東京都豊島区南大塚3-34-7 大塚carna6階", walk_minutes: 1, website_url: "https://www.otsuka-carna-dc.com/",
+    features: ["access", "weekend"],
+    catch_copy: "JR大塚駅から徒歩1分。土曜も診療（日・祝休診）",
+    treatments: [
+      t("whitening_home", 22_000, 22_000, "記載なし", "https://www.otsuka-carna-dc.com/price/", NO_TAX + "。トレー・薬剤代込。追加薬剤11,000円"),
+      t("whitening_dual", 55_000, 55_000, "記載なし", "https://www.otsuka-carna-dc.com/price/", NO_TAX + "。トレー・薬剤代込"),
+      t("ortho_wire", 880_000, 880_000, "記載なし", "https://www.otsuka-carna-dc.com/price/", NO_TAX + "。表側ワイヤー矯正。精密検査55,000円、調整料3,300円（来院ごと）は別"),
+      t("ortho_aligner", 990_000, 990_000, "平均2〜3年", "https://www.otsuka-carna-dc.com/price/", NO_TAX + "。インビザラインフル。精密検査55,000円、調整料3,300円（来院ごと）は別"),
+      t("ortho_partial", 165_000, 495_000, "記載なし", "https://www.otsuka-carna-dc.com/price/", NO_TAX + "。部分矯正165,000円（1歯から）・インビザラインGo 495,000円（平均1年）。精密検査33,000〜55,000円、調整料3,300円（来院ごと）は別"),
+    ],
+  }),
+  otsuka1203({
+    id: id(269), slug: "u-dental-clinic-otsuka", name: "U DENTAL CLINIC 大塚・新大塚",
+    address: "東京都豊島区南大塚3-44-14 シティハウス南大塚レジデンス1階", walk_minutes: 3, website_url: "https://obayashi-dental-otsuka.com/",
+    features: ["weekend"],
+    catch_copy: "JR大塚駅から徒歩3分・新大塚駅から徒歩5分。土曜も診療（日・祝休診）",
+    treatments: [
+      t("whitening_office", 33_000, 33_000, "記載なし", "https://obayashi-dental-otsuka.com/price/", "税込"),
+      t("whitening_home", 33_000, 33_000, "記載なし", "https://obayashi-dental-otsuka.com/price/", "税込。追加ジェル5,500円"),
+      t("ortho_wire", 880_000, 990_000, "記載なし", "https://obayashi-dental-otsuka.com/price/", "表側ワイヤー矯正880,000円、ホワイトワイヤーは＋110,000円（税込）。検査料44,000円、調整料5,500円、保定装置55,000円は別"),
+      t("ortho_lingual", 1_100_000, 1_320_000, "記載なし", "https://obayashi-dental-otsuka.com/price/", "裏側矯正 ハーフ1,100,000円・フル1,320,000円（税込）。検査料44,000円、保定装置55,000円、舌側矯正の調整料は別"),
+      t("ortho_aligner", 1_045_000, 1_045_000, "記載なし", "https://obayashi-dental-otsuka.com/price/", "インビザライン（税込）。検査料44,000円、保定装置55,000円は別"),
+      t("ortho_partial", 330_000, 330_000, "記載なし", "https://obayashi-dental-otsuka.com/price/", "部分矯正330,000円〜（税込）。検査料44,000円、保定装置55,000円は別"),
+    ],
+  }),
+  otsuka1203({
+    id: id(270), slug: "mint-shika-otsuka", name: "ミント歯科・矯正歯科 大塚",
+    address: "東京都豊島区南大塚2-46-3 大塚グリーンビル7階", walk_minutes: 1, website_url: "https://mint-otsuka.jp/",
+    features: ["access", "weekend"],
+    catch_copy: "JR大塚駅南口から徒歩1分。土曜も診療（日・祝休診）",
+    treatments: [
+      t("whitening_office", 33_000, 33_000, "記載なし", "https://mint-otsuka.jp/price.html", "税込"),
+      t("whitening_home", 16_500, 33_000, "記載なし", "https://mint-otsuka.jp/price.html", "片顎16,500円・両顎33,000円（税込）"),
+      t("ortho_wire", 1_100_000, 1_100_000, "記載なし", "https://mint-otsuka.jp/price.html", "全顎（税込）。相談料3,300円、検査料66,000円、調整料5,500円（1回あたり）、保定料33,000〜66,000円は別"),
+      t("ortho_aligner", 1_100_000, 1_100_000, "記載なし", "https://mint-otsuka.jp/price.html", "マウスピース矯正 全顎（税込）。相談料3,300円、検査料66,000円、調整料5,500円（1回あたり）、保定料33,000〜66,000円は別"),
+      t("ortho_partial", 275_000, 550_000, "記載なし", "https://mint-otsuka.jp/price.html", "ワイヤー部分矯正275,000円・マウスピース部分矯正550,000円（症例による）（税込）。検査料66,000円、調整料5,500円（1回あたり）は別"),
+    ],
+  }),
+  otsuka1203({
+    id: id(271), slug: "ao-shika-otsuka", name: "あお歯科・矯正歯科クリニック",
+    address: "東京都豊島区北大塚1-17-8", walk_minutes: 2, website_url: "https://www.ao-dental.net/",
+    features: ["access", "weekend"],
+    catch_copy: "JR大塚駅から徒歩2分。土曜も診療（火・日・祝休診）",
+    treatments: [
+      t("whitening_home", 33_000, 33_000, "記載なし", "https://www.ao-dental.net/about.html", "税込"),
+      t("ortho_wire", 550_000, 990_000, "記載なし", "https://www.ao-dental.net/about.html", "成人全顎矯正（ワイヤーまたはマウスピース）550,000〜990,000円（税込）。基本検査料33,000円、調整料5,500円×来院回数、保定装置料22,000〜44,000円は別"),
+      t("ortho_aligner", 550_000, 990_000, "記載なし", "https://www.ao-dental.net/about.html", "成人全顎矯正（ワイヤーまたはマウスピース）550,000〜990,000円（税込）。基本検査料33,000円、調整料5,500円×来院回数、保定装置料22,000〜44,000円は別"),
+      t("ortho_partial", 165_000, 385_000, "記載なし", "https://www.ao-dental.net/about.html", "成人部分矯正（ワイヤーまたはマウスピース）165,000〜385,000円（税込）。基本検査料33,000円、調整料5,500円×来院回数は別"),
+    ],
+  }),
+  otsuka1203({
+    id: id(272), slug: "ohtawa-shika", name: "大多和歯科医院",
+    address: "東京都豊島区南大塚3-51-3", walk_minutes: 2, website_url: "https://www.ohtawa-dental.or.jp/",
+    features: ["access", "weekend"],
+    catch_copy: "JR大塚駅南口から徒歩2分。平日20時まで診療（火・木の午後は17時30分まで、土・日・祝休診）",
+    treatments: [
+      t("whitening_home", 33_000, 33_000, "記載なし", "https://www.ohtawa-dental.or.jp/whitening/", NO_TAX),
     ],
   }),
 ];
