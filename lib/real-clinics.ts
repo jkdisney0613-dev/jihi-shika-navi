@@ -79,6 +79,17 @@ const tamachi1129 = at("tamachi", "田町駅", "港区", "2026-11-29");
 const tamachi1130 = at("tamachi", "田町駅", "港区", "2026-11-30");
 const nippori1130 = at("nippori", "日暮里駅", "荒川区", "2026-11-30");
 const nishiNippori1130 = at("nishi-nippori", "西日暮里駅", "荒川区", "2026-11-30");
+const nippori1201 = at("nippori", "日暮里駅", "荒川区", "2026-12-01");
+const nishiNippori1201 = at("nishi-nippori", "西日暮里駅", "荒川区", "2026-12-01");
+const kanda1201 = at("kanda", "神田駅", "千代田区", "2026-12-01");
+const kandaChuo1201 = at("kanda", "神田駅", "中央区", "2026-12-01");
+const kanda1202 = at("kanda", "神田駅", "千代田区", "2026-12-02");
+const okachimachi1202 = at("okachimachi", "御徒町駅", "台東区", "2026-12-02");
+const otsuka1203 = at("otsuka", "大塚駅", "豊島区", "2026-12-03");
+const mejiro1204 = at("mejiro", "目白駅", "豊島区", "2026-12-04");
+const mejiroShinjuku1204 = at("mejiro", "目白駅", "新宿区", "2026-12-04");
+const komagome1204 = at("komagome", "駒込駅", "豊島区", "2026-12-04");
+const komagomeKita1204 = at("komagome", "駒込駅", "北区", "2026-12-04");
 
 
 export const REAL_CLINICS: Clinic[] = [
@@ -3025,6 +3036,359 @@ export const REAL_CLINICS: Clinic[] = [
       t("ortho_wire", 808_500, 808_500, "記載なし", "https://www.hdc8148.com/treatment/ortho.html", "本格矯正（成人矯正）。検査料38,500円、処置料5,500円（毎月の来院時）は別"),
       t("ortho_aligner", 935_000, 1_210_000, "記載なし", "https://www.hdc8148.com/treatment/ortho.html", "インビザライン。検査料38,500円、処置料5,500円（毎月の来院時）は別。アソアライナーは片顎385,000円〜"),
       t("ortho_partial", 110_000, 110_000, "記載なし", "https://www.hdc8148.com/treatment/ortho.html", "110,000円〜。検査料38,500円、処置料5,500円（毎月の来院時）は別"),
+    ],
+  }),
+  nippori1201({
+    id: id(252), slug: "nippori-ichiki-shika", name: "市来歯科医院",
+    address: "東京都荒川区西日暮里2-17-5 日暮里サンシャインビル3F", walk_minutes: 1, website_url: "https://www.ichikidental.com/",
+    features: ["access", "weekend"],
+    catch_copy: "日暮里駅東口から徒歩1分。土曜も診療（木・日・祝休診）",
+    treatments: [
+      t("whitening_home", 27_500, 27_500, "2週間分", "https://www.ichikidental.com/fee.php", `プランA（ホームのみ2週間分）。追加ジェル1本6,600円。${NO_TAX}`),
+      t("whitening_dual", 71_500, 110_000, "4週間〜1年間", "https://www.ichikidental.com/fee.php", `プランB（ホーム4週間分＋オフィス4回）71,500円・プランC（ホーム6週間分＋オフィス1年間）110,000円。${NO_TAX}`),
+      t("ortho_wire", 880_000, 880_000, "記載なし", "https://www.ichikidental.com/fee.php", `永久歯列期矯正（ワイヤー）。相談料2,200円、診査診断料66,000円、再診・調整料5,500円は別。${NO_TAX}`),
+      t("ortho_aligner", 495_000, 1_100_000, "記載なし", "https://www.ichikidental.com/fee.php", `インビザラインまたはクリアコレクト。院長担当のマウスピース矯正495,000円〜660,000円（アライナー最大10〜30ステージ、シミュレーション27,500円・再診調整料3,300円/回・リテーナー27,500円〜は別）、全顎矯正のマウスピース1,100,000円（診査診断料・調整料5,500円は別）。${NO_TAX}`),
+    ],
+  }),
+  nishiNippori1201({
+    id: id(253), slug: "nishinippori-matsumoto-shika", name: "マツモト歯科クリニック",
+    address: "東京都荒川区西日暮里4-18-2", walk_minutes: 4, website_url: "https://www.matsumoto-dentalclinic.net/",
+    features: ["weekend"],
+    catch_copy: "JR西日暮里駅から徒歩4分。土曜午前も診療（木・日・祝休診）",
+    treatments: [
+      t("whitening_office", 11_000, 11_000, "1回約30分", "https://www.matsumoto-dentalclinic.net/cosmetic/", "1回10,000円（税別）に消費税10%を足した額"),
+    ],
+  }),
+  kanda1201({
+    id: id(254), slug: "kanda-soba-sogo-shika", name: "神田駅そば総合歯科",
+    address: "東京都千代田区内神田3-20-1 有美ビル2F", walk_minutes: 1, website_url: "https://www.kanda-soba-dc.jp/",
+    features: ["access", "weekend"],
+    catch_copy: "JR神田駅北口から徒歩10秒。土日は自由診療のみ予約制で診療",
+    treatments: [
+      t("whitening_home", 27_500, 27_500, "記載なし", "https://www.kanda-soba-dc.jp/price/", "薬液のみ追加1本3,500円"),
+      t("ortho_wire", 880_000, 1_100_000, "記載なし", "https://www.kanda-soba-dc.jp/price/", "全顎矯正（ワイヤー）。検査・診断33,000円は別。調整料・保定装置の記載なし"),
+      t("ortho_aligner", 660_000, 1_100_000, "記載なし", "https://www.kanda-soba-dc.jp/price/", "全顎矯正（マウスピース型矯正装置）。検査・診断33,000円は別"),
+      t("ortho_partial", 198_000, 781_000, "記載なし", "https://www.kanda-soba-dc.jp/price/", "部分矯正（マウスピース型矯正装置）。検査・診断33,000円は別"),
+    ],
+  }),
+  kanda1201({
+    id: id(255), slug: "kanda-mono-dental", name: "Mono Dental Clinic 神田富山町",
+    address: "東京都千代田区神田富山町8 アツミビル1階", walk_minutes: 3, website_url: "https://mono108.com/",
+    features: ["access", "weekend"],
+    catch_copy: "JR神田駅から徒歩3分。土曜も診療（日・祝休診）",
+    treatments: [
+      t("whitening_office", 41_800, 127_600, "1回〜3回", "https://mono108.com/price/", "オフィス1セット41,800円・オフィス3回のトリプルコース127,600円"),
+      t("whitening_home", 41_800, 41_800, "記載なし", "https://mono108.com/price/", "1セット"),
+      t("whitening_dual", 80_300, 80_300, "記載なし", "https://mono108.com/price/", "デュアルホワイトニングコース（オフィス＋ホーム）"),
+    ],
+  }),
+  kanda1201({
+    id: id(256), slug: "kanda-imagawabashi-shika", name: "神田今川橋歯科クリニック",
+    address: "東京都千代田区鍛冶町2-4-8 エルヘンビル1F", walk_minutes: 2, website_url: "https://imagawabashi-dc.com/",
+    features: ["access"],
+    catch_copy: "神田駅から徒歩2分。平日20時まで診療（金曜は18時まで）",
+    treatments: [
+      t("whitening_office", 27_500, 33_000, "記載なし", "https://imagawabashi-dc.com/price/", "上下前歯27,500円・上下前歯＋第一小臼歯33,000円"),
+      t("whitening_home", 27_500, 27_500, "記載なし", "https://imagawabashi-dc.com/price/"),
+      t("whitening_dual", 55_000, 55_000, "記載なし", "https://imagawabashi-dc.com/price/"),
+    ],
+  }),
+  kandaChuo1201({
+    id: id(257), slug: "kanda-dentalcare-clinic", name: "神田デンタルケアクリニック",
+    address: "東京都中央区日本橋室町4-3-12 バンセイ室町ビル2F", walk_minutes: 3, website_url: "https://www.kanda-dentalcare-clinic.com/",
+    features: ["access", "weekend"],
+    catch_copy: "JR神田駅南口から徒歩3分。土曜も診療（日・祝休診）",
+    treatments: [
+      t("whitening_office", 33_000, 33_000, "記載なし", "https://www.kanda-dentalcare-clinic.com/price.html"),
+      t("whitening_home", 27_500, 27_500, "記載なし", "https://www.kanda-dentalcare-clinic.com/price.html"),
+      t("whitening_dual", 55_000, 55_000, "記載なし", "https://www.kanda-dentalcare-clinic.com/price.html"),
+      t("ortho_wire", 880_000, 880_000, "記載なし", "https://www.kanda-dentalcare-clinic.com/price.html", "全顎矯正 基本料（セラミックブラケット）。矯正初診料5,500円、調整費用5,500円/回、保定装置16,500円〜33,000円は別"),
+      t("ortho_aligner", 440_000, 880_000, "記載なし", "https://www.kanda-dentalcare-clinic.com/price.html", "インビザライン。矯正初診料5,500円、調整費用5,500円/回、保定装置16,500円〜33,000円は別"),
+      t("ortho_partial", 165_000, 165_000, "記載なし", "https://www.kanda-dentalcare-clinic.com/price.html", "基本料165,000円〜。調整費用5,500円/回、保定装置は別"),
+    ],
+  }),
+  kanda1201({
+    id: id(258), slug: "kanda-s-shika", name: "神田エス歯科クリニック",
+    address: "東京都千代田区鍛冶町2-1-4 盛光ビル3F/4F", walk_minutes: 1, website_url: "https://k-sdc.com/",
+    features: ["access", "weekend"],
+    catch_copy: "JR神田駅南口から徒歩10秒。土曜も診療（日・祝休診）",
+    treatments: [
+      t("whitening_office", 55_000, 55_000, "1回", "https://k-sdc.com/price/", NO_TAX),
+      t("whitening_home", 27_500, 33_000, "記載なし", "https://k-sdc.com/price/", `片顎27,500円・両顎33,000円（通常価格。期間限定の半額は載せていません）。追加薬液3,300円。${NO_TAX}`),
+      t("whitening_dual", 77_000, 132_000, "1〜3クール", "https://k-sdc.com/price/", `1クール77,000円・2クール110,000円・3クール132,000円。${NO_TAX}`),
+      t("ortho_aligner", 800_000, 1_300_000, "記載なし", "https://k-sdc.com/price/", `インビザライン フル（通常価格。期間限定の割引は載せていません）。精密検査38,500円、保定装置3セット66,000円は別。月々の調整料は無料。${NO_TAX}`),
+      t("ortho_partial", 350_000, 700_000, "記載なし", "https://k-sdc.com/treatment/mouthpiece/", "インビザライン ライト（税込・調整料0円と記載。通常価格）。精密検査38,500円、保定装置は別"),
+    ],
+  }),
+  kanda1201({
+    id: id(259), slug: "kanda-ekimae-hirano-shika", name: "神田駅前平野歯科クリニック",
+    address: "東京都千代田区鍛冶町2-7-1 神田IKビル2F", walk_minutes: 1, website_url: "https://www.hirano-dent.com/",
+    features: ["access", "weekend"],
+    catch_copy: "神田駅から徒歩1分。土曜も診療（日・祝休診）",
+    treatments: [
+      t("whitening_office", 55_000, 55_000, "記載なし", "https://www.hirano-dent.com/whitening", NO_TAX),
+      t("whitening_home", 27_500, 27_500, "記載なし", "https://www.hirano-dent.com/whitening", NO_TAX),
+      t("whitening_dual", 66_000, 66_000, "記載なし", "https://www.hirano-dent.com/whitening", NO_TAX),
+    ],
+  }),
+  kanda1201({
+    id: id(260), slug: "kanda-yamamoto-shika", name: "山本歯科",
+    address: "東京都千代田区神田多町2-3 不動商事ビル5F", walk_minutes: 3, website_url: "https://yamamoto8148.com/",
+    features: ["access"],
+    catch_copy: "神田駅・小川町駅から徒歩3分。平日19時まで診療",
+    treatments: [
+      t("whitening_office", 55_000, 55_000, "初回スタートセット", "https://yamamoto8148.com/fee/", "オフィス初回スタートセット。追加は1本5,500円"),
+      t("whitening_home", 55_000, 55_000, "2週間分", "https://yamamoto8148.com/fee/", "ホーム スタートセット2週間分"),
+      t("ortho_wire", 800_000, 800_000, "記載なし", "https://yamamoto8148.com/fee/", "矯正（通常）。矯正調整料5,000円/毎月は別。検査料・保定装置の記載なし"),
+      t("ortho_lingual", 1_000_000, 1_000_000, "記載なし", "https://yamamoto8148.com/fee/", "矯正（舌側）。矯正調整料5,000円/毎月は別"),
+      t("ortho_aligner", 1_000_000, 1_200_000, "記載なし", "https://yamamoto8148.com/fee/", "インビザライン 全顎矯正。矯正調整料5,000円/毎月は別"),
+      t("ortho_partial", 200_000, 400_000, "記載なし", "https://yamamoto8148.com/fee/", "インビザライン 部分矯正（上顎か下顎のみ200,000円〜300,000円・上下400,000円）。矯正調整料5,000円/毎月は別"),
+    ],
+  }),
+  kanda1202({
+    id: id(261), slug: "kanda-chika-dental", name: "ちかデンタルクリニック",
+    address: "東京都千代田区内神田2-10-8 ワイ・ワークスビル2F", walk_minutes: 3, website_url: "https://www.chika-dc.com/",
+    features: ["access"],
+    catch_copy: "JR神田駅西口から徒歩3分。平日19時30分まで診療（土・日・祝休診）",
+    treatments: [
+      t("whitening_office", 12_000, 12_000, "記載なし", "https://www.chika-dc.com/price/", NO_TAX),
+      t("whitening_home", 16_000, 16_000, "記載なし", "https://www.chika-dc.com/price/", `ティオンホーム（スターターキット・トレー作製料込み）。追加ホワイトニング材（2本入り）6,600円。${NO_TAX}`),
+    ],
+  }),
+  kanda1202({
+    id: id(262), slug: "kanda-fukushima-shika", name: "神田ふくしま歯科",
+    address: "東京都千代田区神田鍛冶町3-2 6F", walk_minutes: 1, website_url: "https://www.kanda-fukushima-sika.com/",
+    features: ["access"],
+    catch_copy: "JR神田駅北口から徒歩1分",
+    treatments: [
+      t("ortho_wire", 547_800, 657_800, "記載なし", "https://www.kanda-fukushima-sika.com/歯列矯正/料金/", "スタンダード全顎（表側）547,800円・審美矯正（全顎）657,800円。装置代・月々の調整料・保定装置代を含む総額と記載。検査・診断料33,000円は別（税込）"),
+      t("ortho_partial", 165_000, 330_000, "記載なし", "https://www.kanda-fukushima-sika.com/歯列矯正/料金/", "前歯のみ上下 スタンダード165,000円・審美220,000円、片顎 スタンダード275,000円・審美330,000円（税込）。検査・診断料16,500円は別"),
+    ],
+  }),
+  okachimachi1202({
+    id: id(263), slug: "okachimachi-bino-shika", name: "BINO御徒町歯科クリニック",
+    address: "東京都台東区上野3-21-5 BINO御徒町2F", walk_minutes: 1, website_url: "https://bino-dc.jp/",
+    features: ["access", "weekend"],
+    catch_copy: "JR御徒町駅南口から徒歩1分。年中無休で診療（年末年始を除く）",
+    treatments: [
+      t("whitening_office", 25_000, 40_000, "1〜2回", "https://bino-dc.jp/price/", "1回目25,000円・2回セット40,000円（税込）。自由診療のみの場合は初診料5,500円・再診料1,100円が別"),
+      t("whitening_home", 28_000, 28_000, "記載なし", "https://bino-dc.jp/price/", "ジェル2つ付（税込）"),
+      t("whitening_dual", 60_000, 60_000, "記載なし", "https://bino-dc.jp/price/", "オフィス2回＋ホーム（税込）"),
+      t("ortho_wire", 880_000, 880_000, "記載なし", "https://bino-dc.jp/price/", "成人ワイヤー矯正 880,000円〜（税込）。相談無料"),
+      t("ortho_partial", 330_000, 418_000, "記載なし", "https://bino-dc.jp/price/", "インビザラインGO 片顎330,000円・上下418,000円（税込）。診断料（クリンチェック）22,000円、リテーナー33,000円〜は別"),
+    ],
+  }),
+  okachimachi1202({
+    id: id(264), slug: "okachimachi-park-shika", name: "御徒町パーク歯科クリニック",
+    address: "東京都台東区台東4-7-5", walk_minutes: 4, website_url: "https://www.okachimachipark-shika.jp/",
+    features: ["access", "weekend"],
+    catch_copy: "JR御徒町駅南口から徒歩4分。平日20時10分まで・土日も診療（祝日休診）",
+    treatments: [
+      t("whitening_office", 44_000, 44_000, "記載なし", "https://www.okachimachipark-shika.jp/treatment/cosmetic-whitening.html", "税込"),
+      t("whitening_home", 33_000, 33_000, "記載なし", "https://www.okachimachipark-shika.jp/treatment/cosmetic-whitening.html", "税込。追加薬剤2本セット2,200円"),
+      t("whitening_dual", 66_000, 66_000, "記載なし", "https://www.okachimachipark-shika.jp/treatment/cosmetic-whitening.html", "税込"),
+    ],
+  }),
+  okachimachi1202({
+    id: id(265), slug: "okachimachi-matsubara-shika", name: "松原歯科クリニック",
+    address: "東京都台東区元浅草1-17-1", walk_minutes: 10, website_url: "https://matsubara-dc.com/",
+    features: ["weekend"],
+    catch_copy: "JR御徒町駅から徒歩10分・新御徒町駅から徒歩3分。土曜も診療（日・祝休診）",
+    treatments: [
+      t("whitening_office", 19_800, 82_500, "1〜5回", "https://matsubara-dc.com/menu/whitening/", "1回19,800円・2回36,000円・3回51,000円・5回82,500円（税込）"),
+    ],
+  }),
+  okachimachi1202({
+    id: id(266), slug: "ueno-okachimachi-dental", name: "上野御徒町デンタルクリニック",
+    address: "東京都台東区上野3-20-8 小島ビル7階", walk_minutes: 2, website_url: "https://www.uo-dc.com/",
+    features: ["access"],
+    catch_copy: "JR御徒町駅南口から徒歩2分。平日19時まで診療（木・土・日・祝休診）",
+    treatments: [
+      t("whitening_office", 10_000, 20_000, "記載なし", "https://www.uo-dc.com/fee/index.html", "片顎（前歯6本）10,000円・上下（前歯12本）20,000円（税込）"),
+      t("whitening_home", 15_000, 30_000, "記載なし", "https://www.uo-dc.com/fee/index.html", "上か下（ジェル2本付）15,000円・上下（ジェル4本付）30,000円（税込）"),
+      t("ortho_wire", 715_000, 880_000, "記載なし", "https://www.uo-dc.com/fee/index.html", "成人基本矯正料 メタル715,000円〜・セラミック880,000円〜（税込）。検査・診断料33,000円、基本処置料5,500円（月1回）、保定観察料3,300円は別"),
+    ],
+  }),
+  okachimachi1202({
+    id: id(267), slug: "matsuzakaya-dental-ueno", name: "マツザカヤデンタルクリニック",
+    address: "東京都台東区上野3-29-5 松坂屋上野店8F", walk_minutes: 2, website_url: "https://www.matsuzakaya-dental.com/",
+    features: ["access", "weekend"],
+    catch_copy: "JR御徒町駅から徒歩2分。土日・祝日も診療（1月1日・2日のみ休診）",
+    treatments: [
+      t("whitening_office", 10_000, 20_000, "記載なし", "https://www.matsuzakaya-dental.com/fee/index.html", "片顎（前歯6本）10,000円・上下（前歯12本）20,000円（税込）"),
+      t("whitening_home", 15_000, 30_000, "記載なし", "https://www.matsuzakaya-dental.com/fee/index.html", "上か下（ジェル2本付）15,000円・上下（ジェル4本付）30,000円（税込）"),
+      t("ortho_wire", 715_000, 880_000, "記載なし", "https://www.matsuzakaya-dental.com/fee/index.html", "成人基本矯正料 メタル715,000円〜・セラミック880,000円〜（税込）。検査・診断料33,000円、基本処置料5,500円（月1回）、保定観察料3,300円は別"),
+    ],
+  }),
+  otsuka1203({
+    id: id(268), slug: "otsuka-carna-shika", name: "大塚CARNA歯科 矯正歯科",
+    address: "東京都豊島区南大塚3-34-7 大塚carna6階", walk_minutes: 1, website_url: "https://www.otsuka-carna-dc.com/",
+    features: ["access", "weekend"],
+    catch_copy: "JR大塚駅から徒歩1分。土曜も診療（日・祝休診）",
+    treatments: [
+      t("whitening_home", 22_000, 22_000, "記載なし", "https://www.otsuka-carna-dc.com/price/", NO_TAX + "。トレー・薬剤代込。追加薬剤11,000円"),
+      t("whitening_dual", 55_000, 55_000, "記載なし", "https://www.otsuka-carna-dc.com/price/", NO_TAX + "。トレー・薬剤代込"),
+      t("ortho_wire", 880_000, 880_000, "記載なし", "https://www.otsuka-carna-dc.com/price/", NO_TAX + "。表側ワイヤー矯正。精密検査55,000円、調整料3,300円（来院ごと）は別"),
+      t("ortho_aligner", 990_000, 990_000, "平均2〜3年", "https://www.otsuka-carna-dc.com/price/", NO_TAX + "。インビザラインフル。精密検査55,000円、調整料3,300円（来院ごと）は別"),
+      t("ortho_partial", 165_000, 495_000, "記載なし", "https://www.otsuka-carna-dc.com/price/", NO_TAX + "。部分矯正165,000円（1歯から）・インビザラインGo 495,000円（平均1年）。精密検査33,000〜55,000円、調整料3,300円（来院ごと）は別"),
+    ],
+  }),
+  otsuka1203({
+    id: id(269), slug: "u-dental-clinic-otsuka", name: "U DENTAL CLINIC 大塚・新大塚",
+    address: "東京都豊島区南大塚3-44-14 シティハウス南大塚レジデンス1階", walk_minutes: 3, website_url: "https://obayashi-dental-otsuka.com/",
+    features: ["weekend"],
+    catch_copy: "JR大塚駅から徒歩3分・新大塚駅から徒歩5分。土曜も診療（日・祝休診）",
+    treatments: [
+      t("whitening_office", 33_000, 33_000, "記載なし", "https://obayashi-dental-otsuka.com/price/", "税込"),
+      t("whitening_home", 33_000, 33_000, "記載なし", "https://obayashi-dental-otsuka.com/price/", "税込。追加ジェル5,500円"),
+      t("ortho_wire", 880_000, 990_000, "記載なし", "https://obayashi-dental-otsuka.com/price/", "表側ワイヤー矯正880,000円、ホワイトワイヤーは＋110,000円（税込）。検査料44,000円、調整料5,500円、保定装置55,000円は別"),
+      t("ortho_lingual", 1_100_000, 1_320_000, "記載なし", "https://obayashi-dental-otsuka.com/price/", "裏側矯正 ハーフ1,100,000円・フル1,320,000円（税込）。検査料44,000円、保定装置55,000円、舌側矯正の調整料は別"),
+      t("ortho_aligner", 1_045_000, 1_045_000, "記載なし", "https://obayashi-dental-otsuka.com/price/", "インビザライン（税込）。検査料44,000円、保定装置55,000円は別"),
+      t("ortho_partial", 330_000, 330_000, "記載なし", "https://obayashi-dental-otsuka.com/price/", "部分矯正330,000円〜（税込）。検査料44,000円、保定装置55,000円は別"),
+    ],
+  }),
+  otsuka1203({
+    id: id(270), slug: "mint-shika-otsuka", name: "ミント歯科・矯正歯科 大塚",
+    address: "東京都豊島区南大塚2-46-3 大塚グリーンビル7階", walk_minutes: 1, website_url: "https://mint-otsuka.jp/",
+    features: ["access", "weekend"],
+    catch_copy: "JR大塚駅南口から徒歩1分。土曜も診療（日・祝休診）",
+    treatments: [
+      t("whitening_office", 33_000, 33_000, "記載なし", "https://mint-otsuka.jp/price.html", "税込"),
+      t("whitening_home", 16_500, 33_000, "記載なし", "https://mint-otsuka.jp/price.html", "片顎16,500円・両顎33,000円（税込）"),
+      t("ortho_wire", 1_100_000, 1_100_000, "記載なし", "https://mint-otsuka.jp/price.html", "全顎（税込）。相談料3,300円、検査料66,000円、調整料5,500円（1回あたり）、保定料33,000〜66,000円は別"),
+      t("ortho_aligner", 1_100_000, 1_100_000, "記載なし", "https://mint-otsuka.jp/price.html", "マウスピース矯正 全顎（税込）。相談料3,300円、検査料66,000円、調整料5,500円（1回あたり）、保定料33,000〜66,000円は別"),
+      t("ortho_partial", 275_000, 550_000, "記載なし", "https://mint-otsuka.jp/price.html", "ワイヤー部分矯正275,000円・マウスピース部分矯正550,000円（症例による）（税込）。検査料66,000円、調整料5,500円（1回あたり）は別"),
+    ],
+  }),
+  otsuka1203({
+    id: id(271), slug: "ao-shika-otsuka", name: "あお歯科・矯正歯科クリニック",
+    address: "東京都豊島区北大塚1-17-8", walk_minutes: 2, website_url: "https://www.ao-dental.net/",
+    features: ["access", "weekend"],
+    catch_copy: "JR大塚駅から徒歩2分。土曜も診療（火・日・祝休診）",
+    treatments: [
+      t("whitening_home", 33_000, 33_000, "記載なし", "https://www.ao-dental.net/about.html", "税込"),
+      t("ortho_wire", 550_000, 990_000, "記載なし", "https://www.ao-dental.net/about.html", "成人全顎矯正（ワイヤーまたはマウスピース）550,000〜990,000円（税込）。基本検査料33,000円、調整料5,500円×来院回数、保定装置料22,000〜44,000円は別"),
+      t("ortho_aligner", 550_000, 990_000, "記載なし", "https://www.ao-dental.net/about.html", "成人全顎矯正（ワイヤーまたはマウスピース）550,000〜990,000円（税込）。基本検査料33,000円、調整料5,500円×来院回数、保定装置料22,000〜44,000円は別"),
+      t("ortho_partial", 165_000, 385_000, "記載なし", "https://www.ao-dental.net/about.html", "成人部分矯正（ワイヤーまたはマウスピース）165,000〜385,000円（税込）。基本検査料33,000円、調整料5,500円×来院回数は別"),
+    ],
+  }),
+  otsuka1203({
+    id: id(272), slug: "ohtawa-shika", name: "大多和歯科医院",
+    address: "東京都豊島区南大塚3-51-3", walk_minutes: 2, website_url: "https://www.ohtawa-dental.or.jp/",
+    features: ["access", "weekend"],
+    catch_copy: "JR大塚駅南口から徒歩2分。平日20時まで診療（火・木の午後は17時30分まで、土・日・祝休診）",
+    treatments: [
+      t("whitening_home", 33_000, 33_000, "記載なし", "https://www.ohtawa-dental.or.jp/whitening/", NO_TAX),
+    ],
+  }),  mejiro1204({
+    id: id(273), slug: "mejiro-shika-kyosei", name: "目白歯科矯正歯科",
+    address: "東京都豊島区目白3-4-11 ヒューリックビル3F", walk_minutes: 1, website_url: "https://mejiro.gr.jp/",
+    features: ["access", "weekend"],
+    catch_copy: "JR目白駅から徒歩1分。土・日・祝も診療（午後は15時〜18時）",
+    treatments: [
+      t("whitening_office", 44_000, 44_000, "記載なし", "https://mejiro.gr.jp/clinic/cost/", "全顎（税込）"),
+      t("whitening_home", 19_800, 19_800, "記載なし", "https://mejiro.gr.jp/clinic/cost/", "片顎（税込）"),
+      t("ortho_wire", 825_000, 825_000, "約24〜30ヶ月", "https://mejiro.gr.jp/clinic/cost/", "表側矯正・成人（税込）。検査・診断33,000円、調節料5,500円（1回）は別"),
+      t("ortho_lingual", 1_210_000, 1_210_000, "約24〜30ヶ月", "https://mejiro.gr.jp/clinic/cost/", "裏側矯正（税込）。検査・診断33,000円、調節料8,800円（1回）は別"),
+      t("ortho_aligner", 385_000, 935_000, "記載なし", "https://mejiro.gr.jp/clinic/cost/", "マウスピース型矯正 フルタイプ935,000円、ライト全顎550,000円・片顎385,000円、エクスプレス全顎385,000円（税込）。検査・診断33,000円、調節料5,500円（1回）は別"),
+      t("ortho_partial", 38_500, 55_000, "記載なし", "https://mejiro.gr.jp/clinic/cost/", "部分矯正 1歯あたり 表側38,500円・裏側55,000円（税込）。検査・診断33,000円、調節料5,500円（1回）は別"),
+    ],
+  }),
+  mejiroShinjuku1204({
+    id: id(274), slug: "mejiro-maria-shika", name: "目白マリア歯科",
+    address: "東京都新宿区下落合3-16-13 グランドール目白1F", walk_minutes: 5, website_url: "https://www.mejiro-mariadc.com/",
+    features: ["weekend"],
+    catch_copy: "JR目白駅から徒歩5分。土・日も診療（祝日休診）",
+    treatments: [
+      t("whitening_office", 33_000, 99_000, "記載なし", "https://www.mejiro-mariadc.com/about/price/", "1回33,000円・4回99,000円（税込）"),
+      t("whitening_home", 66_000, 66_000, "記載なし", "https://www.mejiro-mariadc.com/about/price/", "1セット（税込）。ホームジェル2本5,500円"),
+      t("whitening_dual", 75_000, 75_000, "記載なし", "https://www.mejiro-mariadc.com/about/price/", "オフィス1回＋ホーム1セット（税込）"),
+      t("ortho_wire", 880_000, 990_000, "記載なし", "https://www.mejiro-mariadc.com/about/price/", "表側矯正880,000円・ホワイトワイヤー990,000円（税込）。矯正相談11,000円、診査・診断55,000円、処置料5,500円（1回）は別"),
+      t("ortho_lingual", 1_320_000, 1_360_000, "記載なし", "https://www.mejiro-mariadc.com/about/price/", "舌側矯正1,320,000円・ハーフリンガル1,360,000円（税込）。矯正相談11,000円、診査・診断55,000円、処置料5,500円（1回）は別"),
+      t("ortho_aligner", 1_100_000, 1_100_000, "記載なし", "https://www.mejiro-mariadc.com/about/price/", "インビザライン（税込）。矯正相談11,000円、診査・診断55,000円、処置料5,500円（1回）は別"),
+      t("ortho_partial", 165_000, 165_000, "記載なし", "https://www.mejiro-mariadc.com/about/price/", "部分矯正（1歯）（税込）。矯正相談11,000円、診査・診断55,000円は別"),
+    ],
+  }),
+  mejiroShinjuku1204({
+    id: id(275), slug: "mejirogaoka-dental", name: "目白ヶ丘デンタルクリニック・矯正歯科",
+    address: "東京都新宿区下落合3-16-17-2F", walk_minutes: 4, website_url: "https://www.mejiro-dental.jp/",
+    features: ["access"],
+    catch_copy: "JR目白駅から徒歩4分。平日診療（土・日・祝休診）",
+    treatments: [
+      t("ortho_wire", 935_000, 990_000, "2〜3年程度", "https://www.mejiro-dental.jp/adult-orthodontics/", "頬側矯正 メタル935,000円・クリア990,000円（税込）。検査料55,000円、処置料5,500円（毎月）、リテーナー33,000円（片顎）は別"),
+      t("ortho_lingual", 1_350_000, 1_350_000, "2〜3年程度", "https://www.mejiro-dental.jp/adult-orthodontics/", "舌側矯正（税込）。検査料55,000円、処置料11,000円（毎月）、リテーナー33,000円（片顎）は別"),
+      t("ortho_aligner", 440_000, 1_100_000, "記載なし", "https://www.mejiro-dental.jp/adult-orthodontics/", "マウスピース型矯正 通常1,100,000円・軽度（7ヶ月以内）440,000円（税込）。検査料55,000円、処置料5,500円（毎月）、リテーナー33,000円（片顎）は別"),
+      t("ortho_partial", 165_000, 330_000, "約6〜24ヶ月", "https://www.mejiro-dental.jp/adult-orthodontics/", "部分矯正（LOT/MTM）（税込）。検査料33,000円、処置料5,500円（毎月）は別"),
+    ],
+  }),
+  mejiro1204({
+    id: id(276), slug: "wakabayashi-shika-mejiro", name: "若林歯科医院",
+    address: "東京都豊島区目白3-4-4 若林ビル1F", walk_minutes: 1, website_url: "https://www.junwdc.jp/",
+    features: ["access", "weekend"],
+    catch_copy: "目白駅から徒歩1分。土曜も診療（木・日・祝休診、予約制）",
+    treatments: [
+      t("whitening_office", 35_200, 35_200, "記載なし", "https://www.junwdc.jp/treat09/", "ティオンオフィス通常価格（税込）。初診料は別"),
+      t("whitening_home", 47_300, 47_300, "記載なし", "https://www.junwdc.jp/treat09/", "トレー上下・ジェル8本込み（税込）"),
+    ],
+  }),
+  mejiro1204({
+    id: id(277), slug: "yasuda-shika-mejiro", name: "安田歯科医院目白",
+    address: "東京都豊島区雑司が谷3丁目11-4 パレ・ドール目白101", walk_minutes: 10, website_url: "https://www.yasuda-shika-mejiro.com/",
+    features: ["weekend"],
+    catch_copy: "JR目白駅から徒歩10分。平日20時まで・土曜も診療（日・祝休診）",
+    treatments: [
+      t("whitening_office", 19_800, 19_800, "記載なし", "https://www.yasuda-shika-mejiro.com/services/", "1回（税込）"),
+    ],
+  }),
+  komagomeKita1204({
+    id: id(278), slug: "kitahara-komagome-shika", name: "きたはら駒込歯科",
+    address: "東京都北区中里2丁目1-4 アジアビル2F", walk_minutes: 1, website_url: "https://kitahara-dds.com/",
+    features: ["access", "weekend"],
+    catch_copy: "JR駒込駅から徒歩1分。平日20時まで・土曜も診療（日・祝休診）",
+    treatments: [
+      t("whitening_office", 24_750, 44_000, "記載なし", "https://kitahara-dds.com/whitening/", "オフィス44,000円・ライトオフィス24,750円（税込）"),
+      t("whitening_home", 35_750, 35_750, "記載なし", "https://kitahara-dds.com/whitening/", "税込。追加ジェル2本3,300円"),
+      t("whitening_dual", 68_750, 68_750, "記載なし", "https://kitahara-dds.com/whitening/", "税込"),
+    ],
+  }),
+  komagome1204({
+    id: id(279), slug: "komagome-shika-takano", name: "こまごめ歯科",
+    address: "東京都豊島区駒込2-15-8 高野ビル1階", walk_minutes: 1, website_url: "https://www.komagome-station-dental.com/",
+    features: ["access"],
+    catch_copy: "JR駒込駅東口から徒歩10秒",
+    treatments: [
+      t("whitening_office", 55_000, 55_000, "記載なし", "https://www.komagome-station-dental.com/fee/", "税込。症状により変わる場合あり"),
+      t("whitening_home", 44_000, 44_000, "記載なし", "https://www.komagome-station-dental.com/fee/", "税込。追加ジェル1本3,300円"),
+      t("ortho_wire", 1_100_000, 1_100_000, "記載なし", "https://www.komagome-station-dental.com/fee/", "全顎矯正（税込）。相談無料。矯正のための抜歯55,000円、矯正用インプラント110,000円（1本）は別"),
+      t("ortho_lingual", 1_650_000, 2_200_000, "記載なし", "https://www.komagome-station-dental.com/fee/", "舌側矯正（税込）。矯正のための抜歯55,000円、矯正用インプラント110,000円（1本）は別"),
+      t("ortho_aligner", 990_000, 1_100_000, "記載なし", "https://www.komagome-station-dental.com/fee/", "クリアコレクト990,000円・インビザライン1,100,000円（税込）"),
+      t("ortho_partial", 495_000, 495_000, "記載なし", "https://www.komagome-station-dental.com/fee/", "部分矯正（税込）"),
+    ],
+  }),
+  komagome1204({
+    id: id(280), slug: "komagome-ekimae-shika-kyosei", name: "駒込駅前歯科クリニック・矯正歯科",
+    address: "東京都豊島区駒込1-42-4 第23菊地ビル1階・2階", walk_minutes: 1, website_url: "https://www.komagome-shika.com/",
+    features: ["access"],
+    catch_copy: "JR駒込駅南口から徒歩0.5分",
+    treatments: [
+      t("whitening_office", 16_500, 27_500, "記載なし", "https://www.komagome-shika.com/price/", "1回 前歯のみ16,500円〜奥歯まで全て27,500円（税込）"),
+      t("whitening_home", 29_700, 29_700, "記載なし", "https://www.komagome-shika.com/price/", "ジェル4本付（税込）。追加ジェル2本6,600円"),
+      t("ortho_wire", 682_000, 1_485_000, "記載なし", "https://www.komagome-shika.com/price/", "ワイヤー矯正（ブラケット・ワイヤーの種類による）（税込、検査・診断込み）。保定装置55,000円、調整・観察5,500円（1回）、抜歯は別"),
+      t("ortho_lingual", 1_298_000, 1_650_000, "記載なし", "https://www.komagome-shika.com/price/", "ハーフリンガル1,298,000円・リンガル1,650,000円（税込、検査・診断込み）。保定装置55,000円、調整・観察8,800円（1回）、抜歯は別"),
+      t("ortho_aligner", 1_045_000, 1_045_000, "記載なし", "https://www.komagome-shika.com/price/", "インビザライン（税込、検査・診断込み）。保定装置55,000円、調整・観察5,500円（1回）、抜歯は別"),
+      t("ortho_partial", 133_870, 737_000, "記載なし", "https://www.komagome-shika.com/price/", "部分矯正（税込、検査・診断込み）。保定装置55,000円、調整・観察5,500円（1回）は別"),
+    ],
+  }),
+  komagome1204({
+    id: id(281), slug: "komagome-ekimae-smile-kyosei", name: "駒込駅前スマイル矯正歯科",
+    address: "東京都豊島区駒込1-42-4 第23菊地ビル6F", walk_minutes: 1, website_url: "https://www.komagome-smile.com/",
+    features: ["access"],
+    catch_copy: "JR駒込駅から徒歩30秒",
+    treatments: [
+      t("ortho_wire", 462_000, 1_133_000, "記載なし", "https://www.komagome-smile.com/price/", "ワイヤー矯正（ワイヤー・ブラケットの種類による）（税込）。検査・診断33,000円、保定装置0〜66,000円は別。調整料0円"),
+      t("ortho_lingual", 1_210_000, 1_540_000, "記載なし", "https://www.komagome-smile.com/price/", "ハーフリンガル1,210,000円・フルリンガル1,540,000円（税込）。検査・診断33,000円、保定装置0〜66,000円は別"),
+      t("ortho_aligner", 440_000, 660_000, "記載なし", "https://www.komagome-smile.com/price/", "マウスピース矯正 軽度440,000円・フル660,000円（税込）。検査・診断33,000円、保定装置0〜66,000円は別"),
+      t("ortho_partial", 275_000, 275_000, "記載なし", "https://www.komagome-smile.com/price/", "マウスピース部分矯正（税込）。検査・診断33,000円、保定装置0〜66,000円は別"),
     ],
   }),
 ];
