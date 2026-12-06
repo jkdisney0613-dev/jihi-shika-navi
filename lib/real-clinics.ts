@@ -90,6 +90,10 @@ const mejiro1204 = at("mejiro", "目白駅", "豊島区", "2026-12-04");
 const mejiroShinjuku1204 = at("mejiro", "目白駅", "新宿区", "2026-12-04");
 const komagome1204 = at("komagome", "駒込駅", "豊島区", "2026-12-04");
 const komagomeKita1204 = at("komagome", "駒込駅", "北区", "2026-12-04");
+const komagome1206 = at("komagome", "駒込駅", "豊島区", "2026-12-06");
+const komagomeKita1206 = at("komagome", "駒込駅", "北区", "2026-12-06");
+const tabata1206 = at("tabata", "田端駅", "北区", "2026-12-06");
+const sugamo1206 = at("sugamo", "巣鴨駅", "豊島区", "2026-12-06");
 
 
 export const REAL_CLINICS: Clinic[] = [
@@ -3389,6 +3393,128 @@ export const REAL_CLINICS: Clinic[] = [
       t("ortho_lingual", 1_210_000, 1_540_000, "記載なし", "https://www.komagome-smile.com/price/", "ハーフリンガル1,210,000円・フルリンガル1,540,000円（税込）。検査・診断33,000円、保定装置0〜66,000円は別"),
       t("ortho_aligner", 440_000, 660_000, "記載なし", "https://www.komagome-smile.com/price/", "マウスピース矯正 軽度440,000円・フル660,000円（税込）。検査・診断33,000円、保定装置0〜66,000円は別"),
       t("ortho_partial", 275_000, 275_000, "記載なし", "https://www.komagome-smile.com/price/", "マウスピース部分矯正（税込）。検査・診断33,000円、保定装置0〜66,000円は別"),
+    ],
+  }),
+  komagome1206({
+    id: id(282), slug: "nakamura-kyousei-komagome", name: "なかむら矯正歯科",
+    address: "東京都豊島区駒込1-43-13 朝美ビル2F", walk_minutes: 1, website_url: "https://www.nakamura-kyousei.com/",
+    features: ["access"],
+    catch_copy: "JR駒込駅南口から徒歩1分の矯正歯科",
+    treatments: [
+      t("ortho_wire", 511_500, 874_500, "記載なし", "https://www.nakamura-kyousei.com/price", "表側ワイヤー矯正（税込）。検査分析診断料66,000円（税別60,000円）、診察料6,600円（1回）は別"),
+      t("ortho_lingual", 1_078_000, 1_419_000, "記載なし", "https://www.nakamura-kyousei.com/price", "裏側矯正（税込）。片顎の舌側は803,000〜1,089,000円。検査分析診断料66,000円（税別60,000円）、診察料は別"),
+      t("ortho_aligner", 308_000, 660_000, "記載なし", "https://www.nakamura-kyousei.com/price", "マウスピース型矯正（税込）。検査分析診断料66,000円（税別60,000円）、診察料6,600円（1回）は別"),
+      t("whitening_office", 12_000, 12_000, "記載なし", "https://www.nakamura-kyousei.com/price", "1回あたり（税込）"),
+    ],
+  }),
+  komagome1206({
+    id: id(283), slug: "komagome-minna-dc", name: "駒込みんなの歯医者さん",
+    address: "東京都豊島区駒込2-14-9 TAS駒込BLD 2F", walk_minutes: 2, website_url: "https://komagome-minna-dc.com/",
+    features: ["access"],
+    catch_copy: "JR駒込駅東口から徒歩2分",
+    treatments: [
+      t("whitening_dual", 88_000, 88_000, "オフィス4回分とホーム", "https://komagome-minna-dc.com/price", "ホームホワイトニング＋オフィスホワイトニング4回分（税込）。別途クリーニング代4,000円"),
+    ],
+  }),
+  komagomeKita1206({
+    id: id(284), slug: "komagome-dc", name: "駒込歯科クリニック",
+    address: "東京都北区田端3-8-9 コンシェリア駒込ANNEX1F", walk_minutes: 5, website_url: "https://www.komagome-dc.com/",
+    features: [],
+    catch_copy: "JR駒込駅から徒歩5分・田端駅から徒歩8分",
+    treatments: [
+      t("whitening_office", 27_500, 27_500, "1回", "https://www.komagome-dc.com/whitening/", "1回（税込）"),
+      t("whitening_home", 27_500, 27_500, "記載なし", "https://www.komagome-dc.com/whitening/", "マウスピースとジェル4本（税込）"),
+      t("whitening_dual", 44_000, 44_000, "記載なし", "https://www.komagome-dc.com/whitening/", "税込"),
+      t("ortho_wire", 693_000, 693_000, "記載なし", "https://www.komagome-dc.com/orthodontic/", "マルチブラケット装置料（税込）。検査診断料5,500円、調節料5,500円（1回）は別"),
+      t("ortho_lingual", 765_000, 765_000, "記載なし", "https://www.komagome-dc.com/orthodontic/", "上顎のみ舌側の装置料（税込）。検査診断料5,500円、調節料11,000円（1回）は別"),
+      t("ortho_aligner", 550_000, 550_000, "記載なし", "https://www.komagome-dc.com/orthodontic/", "クリアライナー装置料（税込）。検査診断料5,500円、調節料5,500円（1回）は別"),
+      t("ortho_partial", 165_000, 165_000, "記載なし", "https://www.komagome-dc.com/orthodontic/", "部分矯正の装置料（税込）。検査診断料5,500円、調節料5,500円（1回）は別"),
+    ],
+  }),
+  tabata1206({
+    id: id(285), slug: "senga-dental-tabata", name: "千賀デンタルクリニック アトレヴィ田端医院",
+    address: "東京都北区東田端1-17-2 アトレヴィ田端3階", walk_minutes: 1, website_url: "https://www.senga-dc-tabata.com/",
+    features: ["access", "weekend"],
+    catch_copy: "JR田端駅直結。年中無休で19時まで診療",
+    treatments: [
+      t("whitening_office", 93_500, 93_500, "オフィス3回", "https://www.senga-dc-tabata.com/whitening/", "GLOW PLAN（オフィス3回）の料金（税込）"),
+      t("whitening_home", 36_300, 36_300, "マウスピースとジェル6本", "https://www.senga-dc-tabata.com/whitening/", "DAILY PLANの料金（税込）"),
+      t("whitening_dual", 60_500, 60_500, "オフィス1回とホームキット", "https://www.senga-dc-tabata.com/whitening/", "PERFECT PLANの料金（税込）"),
+    ],
+  }),
+  tabata1206({
+    id: id(286), slug: "san-shika-clinic-tabata", name: "さん歯科クリニック",
+    address: "東京都北区田端新町3-36-6 高橋ビル1F", walk_minutes: 7, website_url: "https://3shikaclinic.com/",
+    features: [],
+    catch_copy: "JR田端駅から徒歩7分",
+    treatments: [
+      t("whitening_office", 27_500, 27_500, "記載なし", "https://3shikaclinic.com/price/index.html", NO_TAX),
+      t("whitening_home", 24_200, 24_200, "記載なし", "https://3shikaclinic.com/price/index.html", "オパールエッセンスGO。" + NO_TAX),
+      t("ortho_wire", 715_000, 715_000, "記載なし", "https://3shikaclinic.com/price/index.html", "成人のワイヤー矯正 715,000円〜。診断料33,000円、調整料5,500円（毎月）、保定装置16,500円（1個）は別。" + NO_TAX),
+      t("ortho_aligner", 300_000, 300_000, "記載なし", "https://3shikaclinic.com/price/index.html", "アライナー矯正 300,000円〜（症例による）。診断料8,800円は別。" + NO_TAX),
+    ],
+  }),
+  sugamo1206({
+    id: id(287), slug: "senga-dental-sugamo", name: "千賀デンタルクリニック アトレヴィ巣鴨医院",
+    address: "東京都豊島区巣鴨1-16-8 アトレヴィ巣鴨4階", walk_minutes: 1, website_url: "https://www.senga-dc-sugamo.com/",
+    features: ["access", "weekend"],
+    catch_copy: "JR巣鴨駅直結。年中無休で診療",
+    treatments: [
+      t("whitening_office", 93_500, 93_500, "オフィス3回", "https://www.senga-dc-sugamo.com/whitening/", "GLOW PLAN（オフィス3回）の料金（税込）"),
+      t("whitening_home", 36_300, 36_300, "マウスピースとジェル6本", "https://www.senga-dc-sugamo.com/whitening/", "DAILY PLANの料金（税込）"),
+      t("whitening_dual", 60_500, 60_500, "オフィス1回とホームキット", "https://www.senga-dc-sugamo.com/whitening/", "PERFECT PLANの料金（税込）"),
+      t("ortho_wire", 935_000, 935_000, "記載なし", "https://www.senga-dc-sugamo.com/ortho/", "精密検査33,000円、処置料5,500円（1回）、矯正抜歯11,000円は別。" + NO_TAX),
+      t("ortho_aligner", 825_000, 825_000, "記載なし", "https://www.senga-dc-sugamo.com/ortho/", "全顎のマウスピース矯正。処置料5,500円（1回）は別。" + NO_TAX),
+      t("ortho_partial", 187_000, 429_000, "記載なし", "https://www.senga-dc-sugamo.com/ortho/", "前歯のマウスピース矯正（スマイルモア、税込）。精密検査・処置料は無料"),
+    ],
+  }),
+  sugamo1206({
+    id: id(288), slug: "veri-dental-sugamo", name: "ヴェリ歯科・矯正歯科クリニック",
+    address: "東京都豊島区巣鴨3-25-4", walk_minutes: 2, website_url: "https://veridental.com/",
+    features: ["access"],
+    catch_copy: "JR巣鴨駅から徒歩2分",
+    treatments: [
+      t("whitening_office", 14_300, 33_000, "1〜3回", "https://veridental.com/price", "1回14,300円・3回セット33,000円。公式サイトは税別表記のため、消費税10%を加えた額にしています（税別13,000円・30,000円）"),
+      t("whitening_home", 22_000, 22_000, "記載なし", "https://veridental.com/price", "公式サイトは税別表記のため、消費税10%を加えた額にしています（税別20,000円）"),
+      t("ortho_wire", 935_000, 935_000, "記載なし", "https://veridental.com/price", "表側矯正。調整代5,500円（1回）は別。公式サイトは税別表記のため、消費税10%を加えた額にしています（税別850,000円）"),
+      t("ortho_aligner", 935_000, 935_000, "記載なし", "https://veridental.com/price", "マウスピース矯正。調整代5,500円（1回）は別。公式サイトは税別表記のため、消費税10%を加えた額にしています（税別850,000円）"),
+      t("ortho_partial", 550_000, 550_000, "記載なし", "https://veridental.com/price", "部分矯正 550,000円〜。公式サイトは税別表記のため、消費税10%を加えた額にしています（税別500,000円〜）"),
+    ],
+  }),
+  sugamo1206({
+    id: id(289), slug: "mint-dental-sugamo", name: "ミント歯科・矯正歯科 巣鴨",
+    address: "東京都豊島区巣鴨3-14-17 グランパティオ1階", walk_minutes: 6, website_url: "https://mint-sugamo.com/",
+    features: ["weekend"],
+    catch_copy: "巣鴨駅から徒歩6分以内。土曜も18時まで診療（日・祝休診）",
+    treatments: [
+      t("whitening_office", 33_000, 33_000, "記載なし", "https://mint-sugamo.com/price.html", "税込"),
+      t("whitening_home", 16_500, 33_000, "記載なし", "https://mint-sugamo.com/price.html", "片顎16,500円・両顎33,000円（税込）"),
+      t("ortho_wire", 1_100_000, 1_100_000, "記載なし", "https://mint-sugamo.com/price.html", "全体（税込）。相談料3,300円、検査料66,000円、調整料5,500円（1回）、保定料33,000〜66,000円は別"),
+      t("ortho_aligner", 1_100_000, 1_100_000, "記載なし", "https://mint-sugamo.com/price.html", "全体（税込）。相談料3,300円、検査料66,000円、調整料5,500円（1回）、保定料33,000〜66,000円は別"),
+      t("ortho_partial", 275_000, 550_000, "記載なし", "https://mint-sugamo.com/price.html", "ワイヤー部分275,000円・マウスピース部分550,000円（症例による）（税込）。検査料66,000円、調整料・保定料は別"),
+    ],
+  }),
+  sugamo1206({
+    id: id(290), slug: "sugamo-muraoka-dc", name: "巣鴨駅前むらおか歯科クリニック",
+    address: "東京都豊島区巣鴨1-18-8 巣鴨東宝ビル2F", walk_minutes: 1, website_url: "https://www.sugamo-muraoka-dc.com/",
+    features: ["access"],
+    catch_copy: "JR巣鴨駅から徒歩1分",
+    treatments: [
+      t("whitening_home", 19_800, 35_200, "記載なし", "https://www.sugamo-muraoka-dc.com/price/", "片顎19,800円・両顎35,200円（税込）"),
+      t("ortho_wire", 550_000, 990_000, "記載なし", "https://www.sugamo-muraoka-dc.com/price/", "目安（税込）。症例により変わる"),
+      t("ortho_aligner", 660_000, 1_100_000, "記載なし", "https://www.sugamo-muraoka-dc.com/price/", "目安（税込）。症例により変わる"),
+      t("ortho_partial", 110_000, 330_000, "記載なし", "https://www.sugamo-muraoka-dc.com/price/", "目安（税込）。症例により変わる"),
+    ],
+  }),
+  sugamo1206({
+    id: id(291), slug: "sugamo-shimokura-dental", name: "巣鴨シモクラおとなこどもの歯医者さん・矯正歯科・口腔外科",
+    address: "東京都豊島区巣鴨1-2-3", walk_minutes: 4, website_url: "https://www.sugamo-shimokura-dental.com/",
+    features: [],
+    catch_copy: "JR巣鴨駅南口から徒歩4分",
+    treatments: [
+      t("ortho_wire", 1_100_000, 1_100_000, "記載なし", "https://www.sugamo-shimokura-dental.com/price/", "全顎1,100,000円〜（片顎550,000円〜）。アンカースクリュー55,000円は別。" + NO_TAX),
+      t("ortho_aligner", 990_000, 990_000, "記載なし", "https://www.sugamo-shimokura-dental.com/price/", "全顎のマウスピース矯正（シェアスマイル）。" + NO_TAX),
+      t("ortho_partial", 550_000, 550_000, "記載なし", "https://www.sugamo-shimokura-dental.com/price/", "部分のマウスピース矯正（シェアスマイル）。" + NO_TAX),
     ],
   }),
 ];
