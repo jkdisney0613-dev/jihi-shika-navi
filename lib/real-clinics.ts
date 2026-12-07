@@ -94,6 +94,10 @@ const komagome1206 = at("komagome", "駒込駅", "豊島区", "2026-12-06");
 const komagomeKita1206 = at("komagome", "駒込駅", "北区", "2026-12-06");
 const tabata1206 = at("tabata", "田端駅", "北区", "2026-12-06");
 const sugamo1206 = at("sugamo", "巣鴨駅", "豊島区", "2026-12-06");
+const komagomeKita1207 = at("komagome", "駒込駅", "北区", "2026-12-07");
+const sugamo1207 = at("sugamo", "巣鴨駅", "豊島区", "2026-12-07");
+const uguisudani1207 = at("uguisudani", "鶯谷駅", "台東区", "2026-12-07");
+const takanawaGateway1207 = at("takanawa-gateway", "高輪ゲートウェイ駅", "港区", "2026-12-07");
 
 
 export const REAL_CLINICS: Clinic[] = [
@@ -3515,6 +3519,88 @@ export const REAL_CLINICS: Clinic[] = [
       t("ortho_wire", 1_100_000, 1_100_000, "記載なし", "https://www.sugamo-shimokura-dental.com/price/", "全顎1,100,000円〜（片顎550,000円〜）。アンカースクリュー55,000円は別。" + NO_TAX),
       t("ortho_aligner", 990_000, 990_000, "記載なし", "https://www.sugamo-shimokura-dental.com/price/", "全顎のマウスピース矯正（シェアスマイル）。" + NO_TAX),
       t("ortho_partial", 550_000, 550_000, "記載なし", "https://www.sugamo-shimokura-dental.com/price/", "部分のマウスピース矯正（シェアスマイル）。" + NO_TAX),
+    ],
+  }),
+  komagomeKita1207({
+    id: id(292), slug: "osawa-dental-komagome", name: "おおさわ歯科クリニック",
+    address: "東京都北区西ヶ原1-55-9 2F", walk_minutes: 4, website_url: "https://osawa-dental.com/",
+    features: [],
+    catch_copy: "駒込駅から徒歩4分",
+    treatments: [
+      t("whitening_home", 25_300, 25_300, "記載なし", "https://osawa-dental.com/fee/", NO_TAX),
+      t("ortho_aligner", 275_000, 275_000, "記載なし", "https://osawa-dental.com/fee/", "マウスピース矯正 275,000円〜。" + NO_TAX),
+    ],
+  }),
+  sugamo1207({
+    id: id(293), slug: "ebm-dental-sugamo", name: "EBMデンタルクリニックすがも",
+    address: "東京都豊島区巣鴨2-3-10 森川第1ビル4階", walk_minutes: 1, website_url: "https://www.ebm-s.net/",
+    features: ["access"],
+    catch_copy: "JR巣鴨駅北口から徒歩1分",
+    treatments: [
+      t("whitening_office", 33_000, 33_000, "記載なし", "https://www.ebm-s.net/price", "前歯〜小臼歯（税込）"),
+      t("whitening_home", 33_000, 33_000, "記載なし", "https://www.ebm-s.net/price", "オーダーメイドトレーと薬剤を含む（税込）"),
+      t("whitening_dual", 55_000, 55_000, "記載なし", "https://www.ebm-s.net/price", "税込"),
+      t("ortho_wire", 550_000, 550_000, "記載なし", "https://www.ebm-s.net/correct/", "表側矯正 55万円〜（税込）。公式サイトでは調整料0円・総額提示と記載"),
+      t("ortho_partial", 165_000, 165_000, "記載なし", "https://www.ebm-s.net/correct/", "部分矯正 16.5万円〜（税込）"),
+    ],
+  }),
+  sugamo1207({
+    id: id(294), slug: "sugamo-s-shika", name: "巣鴨S歯科矯正歯科",
+    address: "東京都豊島区巣鴨1-17-6 MEFULL巣鴨4階", walk_minutes: 1, website_url: "https://www.sugamo-s-shika.com/",
+    features: ["access"],
+    catch_copy: "JR巣鴨駅から徒歩1分",
+    treatments: [
+      t("whitening_office", 33_000, 44_000, "記載なし", "https://www.sugamo-s-shika.com/price/", "初回44,000円・2回目以降33,000円（税込）"),
+      t("whitening_home", 19_800, 19_800, "記載なし", "https://www.sugamo-s-shika.com/price/", "オパールエッセンスgo（税込）。カスタムトレーは片顎22,000円・上下44,000円で別"),
+      t("whitening_dual", 77_000, 77_000, "記載なし", "https://www.sugamo-s-shika.com/price/", "税込"),
+      t("ortho_wire", 770_000, 957_000, "記載なし", "https://www.sugamo-s-shika.com/treatment/oprthodontic/", "成人矯正（ブラケット装置、税込）。精密検査・診断55,000円、診察料6,600円（1回）、保定装置44,000円（上下）は別"),
+      t("ortho_aligner", 660_000, 979_000, "記載なし", "https://www.sugamo-s-shika.com/treatment/oprthodontic/", "インビザライン（税込）。精密検査・診断55,000円、診察料5,500円（1回）、保定装置44,000円（上下）は別"),
+      t("ortho_lingual", 1_320_000, 1_485_000, "記載なし", "https://www.sugamo-s-shika.com/treatment/oprthodontic/", "ハーフリンガル1,320,000円・フルリンガル1,485,000円（税込）。精密検査・診断55,000円、診察料11,000円（1回）は別"),
+      t("ortho_partial", 165_000, 770_000, "記載なし", "https://www.sugamo-s-shika.com/treatment/oprthodontic/", "ワイヤー165,000〜550,000円・マウスピース385,000〜770,000円（税込）。精密検査・診断55,000円は別"),
+    ],
+  }),
+  uguisudani1207({
+    id: id(295), slug: "uguisudani-ekimae-shika", name: "うぐいす谷駅前歯科",
+    address: "東京都台東区根岸1-8-18 高松ビル3F", walk_minutes: 1, website_url: "https://uguisudani-e-shika.com/",
+    features: ["access"],
+    catch_copy: "JR鶯谷駅北口から徒歩約30秒",
+    treatments: [
+      t("whitening_office", 33_000, 33_000, "記載なし", "https://uguisudani-e-shika.com/price/", "スタンダード（税込）。15分延長ごとに3,300〜5,500円が加算"),
+      t("whitening_home", 33_000, 55_000, "2週間分のジェル", "https://uguisudani-e-shika.com/price/", "上の歯のみ33,000円・上下55,000円（トレー・ジェル込み、税込）"),
+    ],
+  }),
+  uguisudani1207({
+    id: id(296), slug: "uguisu-dental-clinic", name: "うぐいす歯科クリニック",
+    address: "東京都台東区根岸3-1-22 立花鶯谷ビル1F", walk_minutes: 3, website_url: "https://www.uguisu-dental.com/",
+    features: [],
+    catch_copy: "JR鶯谷駅南口から徒歩3分",
+    treatments: [
+      t("whitening_office", 27_500, 27_500, "記載なし", "https://www.uguisu-dental.com/price/list/", NO_TAX),
+    ],
+  }),
+  takanawaGateway1207({
+    id: id(297), slug: "yone-dental-takanawa", name: "ヨネデンタルオフィス高輪",
+    address: "東京都港区高輪2-15-15 協和高輪マンション1F", walk_minutes: 6, website_url: "https://www.yone-dental.com/",
+    features: [],
+    catch_copy: "高輪ゲートウェイ駅から徒歩6分",
+    treatments: [
+      t("whitening_office", 33_000, 33_000, "記載なし", "https://www.yone-dental.com/medical/price.html", "税込"),
+      t("whitening_home", 33_000, 33_000, "記載なし", "https://www.yone-dental.com/medical/price.html", "税込"),
+      t("whitening_dual", 55_000, 55_000, "記載なし", "https://www.yone-dental.com/medical/price.html", "税込"),
+    ],
+  }),
+  takanawaGateway1207({
+    id: id(298), slug: "sengakuji-ekimae-dental", name: "泉岳寺駅前歯科クリニック",
+    address: "東京都港区三田3-10-1 アーバンネット三田ビル1F", walk_minutes: 7, website_url: "https://sengakuji-ekimae-dental.com/",
+    features: [],
+    catch_copy: "JR高輪ゲートウェイ駅から徒歩7分",
+    treatments: [
+      t("whitening_office", 38_500, 38_500, "記載なし", "https://sengakuji-ekimae-dental.com/fee/", "税込"),
+      t("whitening_home", 33_000, 33_000, "記載なし", "https://sengakuji-ekimae-dental.com/fee/", "マウスピースと薬剤（税込）"),
+      t("whitening_dual", 69_300, 137_500, "記載なし", "https://sengakuji-ekimae-dental.com/fee/", "税込"),
+      t("ortho_wire", 715_000, 715_000, "記載なし", "https://sengakuji-ekimae-dental.com/fee/", "全体（税込）。診断料55,000円、管理料3,300円（毎月）は別"),
+      t("ortho_aligner", 770_000, 770_000, "記載なし", "https://sengakuji-ekimae-dental.com/fee/", "インビザライン全体（税込）。診断料55,000円、管理料3,300円（毎月）は別"),
+      t("ortho_partial", 55_000, 550_000, "記載なし", "https://sengakuji-ekimae-dental.com/fee/", "ワイヤー部分55,000〜550,000円・インビザライン部分440,000〜550,000円（税込）。診断料55,000円は別"),
     ],
   }),
 ];
