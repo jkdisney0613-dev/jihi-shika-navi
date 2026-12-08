@@ -98,6 +98,9 @@ const komagomeKita1207 = at("komagome", "駒込駅", "北区", "2026-12-07");
 const sugamo1207 = at("sugamo", "巣鴨駅", "豊島区", "2026-12-07");
 const uguisudani1207 = at("uguisudani", "鶯谷駅", "台東区", "2026-12-07");
 const takanawaGateway1207 = at("takanawa-gateway", "高輪ゲートウェイ駅", "港区", "2026-12-07");
+const shinagawa1208 = at("shinagawa", "品川駅", "港区", "2026-12-08");
+const shimbashi1208 = at("shimbashi", "新橋駅", "港区", "2026-12-08");
+const ebisu1208 = at("ebisu", "恵比寿駅", "渋谷区", "2026-12-08");
 
 
 export const REAL_CLINICS: Clinic[] = [
@@ -3601,6 +3604,42 @@ export const REAL_CLINICS: Clinic[] = [
       t("ortho_wire", 715_000, 715_000, "記載なし", "https://sengakuji-ekimae-dental.com/fee/", "全体（税込）。診断料55,000円、管理料3,300円（毎月）は別"),
       t("ortho_aligner", 770_000, 770_000, "記載なし", "https://sengakuji-ekimae-dental.com/fee/", "インビザライン全体（税込）。診断料55,000円、管理料3,300円（毎月）は別"),
       t("ortho_partial", 55_000, 550_000, "記載なし", "https://sengakuji-ekimae-dental.com/fee/", "ワイヤー部分55,000〜550,000円・インビザライン部分440,000〜550,000円（税込）。診断料55,000円は別"),
+    ],
+  }),
+  shinagawa1208({
+    id: id(299), slug: "shinagawa-ichikawa-dental", name: "市川歯科医院",
+    address: "東京都港区港南2-16-7 品川Vタワーメディカルゾーン2F", walk_minutes: 7, website_url: "https://www.ichikawa-dental.tokyo/",
+    features: [],
+    catch_copy: "JR・京急品川駅から徒歩7分。マウスピース矯正に対応",
+    treatments: [
+      t("ortho_aligner", 220_000, 1_100_000, "半年〜2年程・5回〜10回", "https://www.ichikawa-dental.tokyo/orthodontic/", "治療費（税込）。症例により前後します"),
+    ],
+  }),
+  shimbashi1208({
+    id: id(300), slug: "shimbashi-2in1-dental-nittele", name: "2in1デンタルクリニック 日テレプラザ",
+    address: "東京都港区東新橋1-6-1 日本テレビタワーB1", walk_minutes: 3, website_url: "https://2in1dcn.jp/",
+    features: ["access", "weekend"],
+    catch_copy: "JR新橋駅汐留口から徒歩3分。土曜も診療",
+    treatments: [
+      t("whitening_office", 33_000, 33_000, "1回（60〜90分）", "https://2in1dcn.jp/price/", "ビヨンド（税込）"),
+      t("whitening_home", 27_500, 27_500, "2〜4週間ほど", "https://2in1dcn.jp/price/", "マウスピース＋ジェル4.8ml＋ケース（税込）"),
+      t("whitening_dual", 49_500, 49_500, "記載なし", "https://2in1dcn.jp/price/", "ホームとオフィスの併用（税込）"),
+      t("ortho_wire", 880_000, 880_000, "記載なし", "https://2in1dcn.jp/price/", "全顎・表側（税込）。調整費5,500円/回は別"),
+      t("ortho_lingual", 1_210_000, 1_595_000, "記載なし", "https://2in1dcn.jp/price/", "上顎のみ裏側（ハーフリンガル）1,210,000円・上下裏側1,595,000円（税込）。調整費7,700円/回は別"),
+      t("ortho_partial", 220_000, 550_000, "記載なし", "https://2in1dcn.jp/price/", "税込"),
+      t("ortho_aligner", 220_000, 1_320_000, "記載なし", "https://2in1dcn.jp/price/", "税込"),
+    ],
+  }),
+  ebisu1208({
+    id: id(301), slug: "ebisu-essential-dental", name: "essential DENTAL CLINIC EBISU",
+    address: "東京都渋谷区恵比寿南2-1-4 ジョワレ恵比寿4階", walk_minutes: 3, website_url: "https://essential-dc.com/",
+    features: ["access", "weekend"],
+    catch_copy: "恵比寿駅から徒歩3分。土日も診療（月曜・祝日休診）",
+    treatments: [
+      t("whitening_office", 12_100, 36_300, "1〜3回照射", "https://essential-dc.com/price/", "松風1回12,100円〜3回36,300円、ティオン3回照射22,000円（税込）"),
+      t("whitening_home", 22_000, 22_000, "記載なし", "https://essential-dc.com/price/", "トレー代（税込）。ジェル1本2,750円は別"),
+      t("whitening_dual", 44_000, 44_000, "記載なし", "https://essential-dc.com/price/", "税込"),
+      t("ortho_aligner", 88_000, 440_000, "記載なし", "https://essential-dc.com/price/", "ASOアライナー88,000円、インビザラインGO（上下）440,000円（税込）。調整料無料"),
     ],
   }),
 ];
