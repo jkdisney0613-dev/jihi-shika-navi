@@ -101,6 +101,11 @@ const takanawaGateway1207 = at("takanawa-gateway", "高輪ゲートウェイ駅"
 const shinagawa1208 = at("shinagawa", "品川駅", "港区", "2026-12-08");
 const shimbashi1208 = at("shimbashi", "新橋駅", "港区", "2026-12-08");
 const ebisu1208 = at("ebisu", "恵比寿駅", "渋谷区", "2026-12-08");
+const uguisudani1209 = at("uguisudani", "鶯谷駅", "台東区", "2026-12-09");
+const komagome1209 = at("komagome", "駒込駅", "豊島区", "2026-12-09");
+const komagomeKita1209 = at("komagome", "駒込駅", "北区", "2026-12-09");
+const nippori1209 = at("nippori", "日暮里駅", "荒川区", "2026-12-09");
+const akihabara1209 = at("akihabara", "秋葉原駅", "千代田区", "2026-12-09");
 
 
 export const REAL_CLINICS: Clinic[] = [
@@ -3640,6 +3645,63 @@ export const REAL_CLINICS: Clinic[] = [
       t("whitening_home", 22_000, 22_000, "記載なし", "https://essential-dc.com/price/", "トレー代（税込）。ジェル1本2,750円は別"),
       t("whitening_dual", 44_000, 44_000, "記載なし", "https://essential-dc.com/price/", "税込"),
       t("ortho_aligner", 88_000, 440_000, "記載なし", "https://essential-dc.com/price/", "ASOアライナー88,000円、インビザラインGO（上下）440,000円（税込）。調整料無料"),
+    ],
+  }),
+  uguisudani1209({
+    id: id(302), slug: "uguisudani-takamatsu-dental", name: "高松歯科",
+    address: "東京都台東区根岸1-5-13 深澤ビル2F", walk_minutes: 3, website_url: "https://www.takamatsu-sika.jp/",
+    features: [],
+    catch_copy: "JR鶯谷駅北口から徒歩3分",
+    treatments: [
+      t("whitening_office", 8_000, 8_000, "1回", "https://www.takamatsu-sika.jp/treatment/whitening", `1回の料金。${NO_TAX}`),
+      t("whitening_home", 30_000, 30_000, "記載なし", "https://www.takamatsu-sika.jp/treatment/whitening", `単独の場合。オフィスホワイトニングと併用すると20,000円。${NO_TAX}`),
+    ],
+  }),
+  komagome1209({
+    id: id(303), slug: "komagome-dental-office", name: "駒込デンタルオフィス",
+    address: "東京都豊島区駒込2-3-3 駒込北口ビル1F・2F", walk_minutes: 1, website_url: "https://www.komagome-dental.com/",
+    features: ["access"],
+    catch_copy: "JR駒込駅北口から徒歩1分",
+    treatments: [
+      t("whitening_office", 38_500, 38_500, "記載なし", "https://www.komagome-dental.com/service/", "オパールエッセンス35%（税込）"),
+      t("whitening_home", 27_500, 27_500, "記載なし", "https://www.komagome-dental.com/service/", "オパールエッセンス20%（税込）"),
+      t("whitening_dual", 66_000, 66_000, "記載なし", "https://www.komagome-dental.com/service/", "税込"),
+      t("ortho_wire", 298_000, 550_000, "記載なし", "https://www.komagome-dental.com/service/", `表側矯正。${NO_TAX}`),
+      t("ortho_lingual", 338_000, 550_000, "記載なし", "https://www.komagome-dental.com/service/", `裏側矯正。${NO_TAX}`),
+      t("ortho_aligner", 330_000, 550_000, "記載なし", "https://www.komagome-dental.com/service/", `マウスピース型矯正装置。${NO_TAX}`),
+      t("ortho_partial", 145_000, 385_000, "記載なし", "https://www.komagome-dental.com/service/", NO_TAX),
+    ],
+  }),
+  komagomeKita1209({
+    id: id(304), slug: "komagome-link-dental", name: "Link歯科・矯正歯科駒込",
+    address: "東京都北区中里1-5-5 保坂ビル1F", walk_minutes: 1, website_url: "https://link-dental.com/",
+    features: ["access"],
+    catch_copy: "JR駒込駅から徒歩1分",
+    treatments: [
+      t("whitening_office", 33_000, 33_000, "記載なし", "https://link-dental.com/price/", NO_TAX),
+      t("whitening_home", 22_000, 22_000, "記載なし", "https://link-dental.com/price/", `片顎の料金。${NO_TAX}`),
+      t("ortho_wire", 792_000, 792_000, "記載なし", "https://link-dental.com/price/", `成人矯正治療。矯正検査診断料8,800円、保定装置（両顎）55,000円、矯正再診料6,600円は別。${NO_TAX}`),
+      t("ortho_aligner", 418_000, 1_067_000, "記載なし", "https://link-dental.com/price/", `14枚まで片顎418,000円・両顎495,000円、枚数制限なし1,067,000円。矯正検査診断料8,800円、保定装置は別。${NO_TAX}`),
+      t("ortho_partial", 275_000, 275_000, "記載なし", "https://link-dental.com/price/", `275,000円〜。矯正検査診断料8,800円は別。${NO_TAX}`),
+    ],
+  }),
+  nippori1209({
+    id: id(305), slug: "nippori-circle-dental", name: "サークル歯科クリニック日暮里",
+    address: "東京都荒川区西日暮里2-18-2 3F", walk_minutes: 1, website_url: "https://www.tokuhoukai-nippori.com/",
+    features: ["access"],
+    catch_copy: "日暮里駅から徒歩1分",
+    treatments: [
+      t("ortho_aligner", 850_000, 850_000, "記載なし", "https://www.tokuhoukai-nippori.com/mouthpiece/", "マウスピース矯正・全顎（税込）。診査・診断料40,000円、CT連動費用10,000円、調整料3,000円/回は別"),
+    ],
+  }),
+  akihabara1209({
+    id: id(306), slug: "akihabara-smile-design-dental", name: "スマイルデザインデンタルクリニック秋葉原",
+    address: "東京都千代田区神田松永町17-2 アサヒKビル5階", walk_minutes: 3, website_url: "https://smile-design-dc.com/",
+    features: [],
+    catch_copy: "JR秋葉原駅昭和通り口から徒歩3分",
+    treatments: [
+      t("whitening_home", 27_500, 27_500, "記載なし", "https://smile-design-dc.com/price", "ホームホワイトニングセット（税込）。トレー印象1,100円は別"),
+      t("ortho_partial", 165_000, 300_000, "約6〜14週間", "https://smile-design-dc.com/ortho", "マウスピースによる部分矯正 3回コース165,000円・7回コース300,000円（税込）。精密診断44,000円、保定用リテーナー22,000円は別"),
     ],
   }),
 ];
