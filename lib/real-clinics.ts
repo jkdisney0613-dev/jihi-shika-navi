@@ -111,6 +111,7 @@ const shimbashiChuo1210 = at("shimbashi", "新橋駅", "中央区", "2026-12-10"
 const yurakuchoChuo1210 = at("yurakucho", "有楽町駅", "中央区", "2026-12-10");
 const meguro1210 = at("meguro", "目黒駅", "目黒区", "2026-12-10");
 const hamamatsucho1210 = at("hamamatsucho", "浜松町駅", "港区", "2026-12-10");
+const okachimachi1211 = at("okachimachi", "御徒町駅", "台東区", "2026-12-11");
 
 
 export const REAL_CLINICS: Clinic[] = [
@@ -3790,6 +3791,16 @@ export const REAL_CLINICS: Clinic[] = [
     treatments: [
       t("whitening_office", 27_500, 44_000, "1〜2回", "https://www.wtc-dental.jp/clinic", "上下顎16〜20本。1回27,500円、2回セット44,000円（税込）"),
       t("whitening_home", 30_800, 30_800, "記載なし", "https://www.wtc-dental.jp/clinic", "税込"),
+    ],
+  }),
+  okachimachi1211({
+    id: id(315), slug: "ueno-smile-shika", name: "上野スマイル歯科",
+    address: "東京都台東区上野6-2-14 喜久屋ビル8階", walk_minutes: 1, website_url: "https://ueno-smile.com/",
+    features: ["access"],
+    catch_copy: "JR御徒町駅北口から徒歩1分",
+    treatments: [
+      t("ortho_aligner", 935_000, 1_045_000, "記載なし", "https://ueno-smile.com/fee/", "インビザライン 平均的症例935,000円・難症例1,045,000円（税込）"),
+      t("ortho_wire", 900_000, 1_000_000, "記載なし", "https://ueno-smile.com/fee/", "メタル・クリアブラケット 平均的症例900,000円・難症例1,000,000円（税込）。調整料は無料"),
     ],
   }),
 ];
