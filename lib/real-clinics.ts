@@ -112,6 +112,7 @@ const yurakuchoChuo1210 = at("yurakucho", "有楽町駅", "中央区", "2026-12-
 const meguro1210 = at("meguro", "目黒駅", "目黒区", "2026-12-10");
 const hamamatsucho1210 = at("hamamatsucho", "浜松町駅", "港区", "2026-12-10");
 const okachimachi1211 = at("okachimachi", "御徒町駅", "台東区", "2026-12-11");
+const shinOkubo1213 = at("shin-okubo", "新大久保駅", "新宿区", "2026-12-13");
 
 
 export const REAL_CLINICS: Clinic[] = [
@@ -3801,6 +3802,18 @@ export const REAL_CLINICS: Clinic[] = [
     treatments: [
       t("ortho_aligner", 935_000, 1_045_000, "記載なし", "https://ueno-smile.com/fee/", "インビザライン 平均的症例935,000円・難症例1,045,000円（税込）"),
       t("ortho_wire", 900_000, 1_000_000, "記載なし", "https://ueno-smile.com/fee/", "メタル・クリアブラケット 平均的症例900,000円・難症例1,000,000円（税込）。調整料は無料"),
+    ],
+  }),
+  shinOkubo1213({
+    id: id(316), slug: "clover-dental-office-shinjuku", name: "クローバーデンタルオフィス新宿",
+    address: "東京都新宿区百人町1-15-21 レアル新宿3F", walk_minutes: 1, website_url: "https://clover-do.com/",
+    features: ["access"],
+    catch_copy: "JR山手線新大久保駅から徒歩1分。インビザラインの相談は無料",
+    treatments: [
+      t("whitening_office", 13_000, 25_000, "1回", "https://clover-do.com/", "オフィスホワイトニング（リピート1回）13,000円・ブーストホワイトニング1回25,000円（税込）。初回お試し7,980円"),
+      t("whitening_home", 27_500, 27_500, "ジェル1本付", "https://clover-do.com/", "税込。追加ジェル1本2,200円"),
+      t("whitening_dual", 68_000, 68_000, "ブースト2回＋ホーム", "https://clover-do.com/", "ブーストホワイトニング2回セット＋ホームホワイトニングジェル1本（税込）"),
+      t("ortho_aligner", 484_000, 891_000, "記載なし", "https://clover-do.com/", "インビザライン ライト484,000円・モデレート682,000円・フル891,000円（いずれも税込・検査費込み）"),
     ],
   }),
 ];
