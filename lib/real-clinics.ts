@@ -113,6 +113,7 @@ const meguro1210 = at("meguro", "目黒駅", "目黒区", "2026-12-10");
 const hamamatsucho1210 = at("hamamatsucho", "浜松町駅", "港区", "2026-12-10");
 const okachimachi1211 = at("okachimachi", "御徒町駅", "台東区", "2026-12-11");
 const shinOkubo1213 = at("shin-okubo", "新大久保駅", "新宿区", "2026-12-13");
+const gotanda1214 = at("gotanda", "五反田駅", "品川区", "2026-12-14");
 
 
 export const REAL_CLINICS: Clinic[] = [
@@ -3814,6 +3815,28 @@ export const REAL_CLINICS: Clinic[] = [
       t("whitening_home", 27_500, 27_500, "ジェル1本付", "https://clover-do.com/", "税込。追加ジェル1本2,200円"),
       t("whitening_dual", 68_000, 68_000, "ブースト2回＋ホーム", "https://clover-do.com/", "ブーストホワイトニング2回セット＋ホームホワイトニングジェル1本（税込）"),
       t("ortho_aligner", 484_000, 891_000, "記載なし", "https://clover-do.com/", "インビザライン ライト484,000円・モデレート682,000円・フル891,000円（いずれも税込・検査費込み）"),
+    ],
+  }),
+  gotanda1214({
+    id: id(317), slug: "kira-dental-gotanda", name: "Kira Dental 五反田",
+    address: "東京都品川区東五反田2-3-3 AMビル2F", walk_minutes: 1, website_url: "https://kiradental.jp/gotanda/",
+    features: ["access"],
+    catch_copy: "五反田駅から徒歩1分",
+    treatments: [
+      t("whitening_office", 22_000, 22_000, "記載なし", "https://kiradental.jp/gotanda/treatment/whitening/", "税込"),
+      t("whitening_home", 22_000, 22_000, "記載なし", "https://kiradental.jp/gotanda/treatment/whitening/", "税込"),
+      t("ortho_aligner", 440_000, 660_000, "記載なし", "https://kiradental.jp/gotanda/treatment/orthodontics/", "マウスピース矯正 片顎440,000円〜・両顎660,000円〜（税込）。検査料・保定装置の記載なし"),
+      t("ortho_wire", 990_000, 1_100_000, "記載なし", "https://kiradental.jp/gotanda/treatment/orthodontics/", "メタル990,000円・ホワイト1,100,000円（税込）。検査料・保定装置の記載なし"),
+    ],
+  }),
+  gotanda1214({
+    id: id(318), slug: "tokyo-southern-garden-saito-shika", name: "東京サザンガーデン さいとう歯科",
+    address: "東京都品川区東五反田2-10-1 パークタワーグランスカイ203", walk_minutes: 5, website_url: "https://www.saito-dc20.com/",
+    features: [],
+    catch_copy: "五反田駅から徒歩5分",
+    treatments: [
+      t("whitening_home", 33_000, 33_000, "約2週間分", "https://www.saito-dc20.com/whitening", "上下。マウスピース1つと薬剤2本込み（税込）。追加薬剤1本2,200円"),
+      t("ortho_aligner", 440_000, 495_000, "記載なし", "https://www.saito-dc20.com/kyosei/index.html", "インビザライン GO/GO Plus（税込）。精密検査33,000円、調整料5,500円、保定22,000〜44,000円は別"),
     ],
   }),
 ];
