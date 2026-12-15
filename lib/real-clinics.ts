@@ -114,6 +114,7 @@ const hamamatsucho1210 = at("hamamatsucho", "浜松町駅", "港区", "2026-12-1
 const okachimachi1211 = at("okachimachi", "御徒町駅", "台東区", "2026-12-11");
 const shinOkubo1213 = at("shin-okubo", "新大久保駅", "新宿区", "2026-12-13");
 const gotanda1214 = at("gotanda", "五反田駅", "品川区", "2026-12-14");
+const ueno1215 = at("ueno", "上野駅", "台東区", "2026-12-15");
 
 
 export const REAL_CLINICS: Clinic[] = [
@@ -3837,6 +3838,16 @@ export const REAL_CLINICS: Clinic[] = [
     treatments: [
       t("whitening_home", 33_000, 33_000, "約2週間分", "https://www.saito-dc20.com/whitening", "上下。マウスピース1つと薬剤2本込み（税込）。追加薬剤1本2,200円"),
       t("ortho_aligner", 440_000, 495_000, "記載なし", "https://www.saito-dc20.com/kyosei/index.html", "インビザライン GO/GO Plus（税込）。精密検査33,000円、調整料5,500円、保定22,000〜44,000円は別"),
+    ],
+  }),
+  ueno1215({
+    id: id(319), slug: "ueno-simple-shika", name: "上野シンプル歯科",
+    address: "東京都台東区上野6-16-5-301", walk_minutes: 2, website_url: "https://simple-dc.net/",
+    features: ["access"],
+    catch_copy: "上野駅から徒歩2分",
+    treatments: [
+      t("whitening_home", 33_000, 33_000, "記載なし", "https://simple-dc.net/%e3%83%9b%e3%83%af%e3%82%a4%e3%83%88%e3%83%8b%e3%83%b3%e3%82%b0-2", `ホームホワイトニング。${NO_TAX}`),
+      t("ortho_partial", 319_000, 495_000, "4〜6か月", "https://simple-dc.net/%e3%83%9e%e3%82%a6%e3%82%b9%e3%83%94%e3%83%bc%e3%82%b9%e7%9f%af%e6%ad%a3", "前歯の透明マウスピース部分矯正 4か月319,000円・6か月495,000円（税込）。診断・分析料33,000円（税込）は別"),
     ],
   }),
 ];
