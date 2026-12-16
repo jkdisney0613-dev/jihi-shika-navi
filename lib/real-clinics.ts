@@ -115,6 +115,8 @@ const okachimachi1211 = at("okachimachi", "御徒町駅", "台東区", "2026-12-
 const shinOkubo1213 = at("shin-okubo", "新大久保駅", "新宿区", "2026-12-13");
 const gotanda1214 = at("gotanda", "五反田駅", "品川区", "2026-12-14");
 const ueno1215 = at("ueno", "上野駅", "台東区", "2026-12-15");
+const shinagawa1216 = at("shinagawa", "品川駅", "港区", "2026-12-16");
+const akihabaraTaito1216 = at("akihabara", "秋葉原駅", "台東区", "2026-12-16");
 
 
 export const REAL_CLINICS: Clinic[] = [
@@ -3848,6 +3850,27 @@ export const REAL_CLINICS: Clinic[] = [
     treatments: [
       t("whitening_home", 33_000, 33_000, "記載なし", "https://simple-dc.net/%e3%83%9b%e3%83%af%e3%82%a4%e3%83%88%e3%83%8b%e3%83%b3%e3%82%b0-2", `ホームホワイトニング。${NO_TAX}`),
       t("ortho_partial", 319_000, 495_000, "4〜6か月", "https://simple-dc.net/%e3%83%9e%e3%82%a6%e3%82%b9%e3%83%94%e3%83%bc%e3%82%b9%e7%9f%af%e6%ad%a3", "前歯の透明マウスピース部分矯正 4か月319,000円・6か月495,000円（税込）。診断・分析料33,000円（税込）は別"),
+    ],
+  }),
+  shinagawa1216({
+    id: id(320), slug: "takashima-dental-office-shinagawa", name: "高島デンタルオフィス アレア品川",
+    address: "東京都港区港南1-9-36 アレア品川2F", walk_minutes: 1, website_url: "https://takashima-dentaloffice.com/",
+    features: ["access"],
+    catch_copy: "品川駅港南口から徒歩1分",
+    treatments: [
+      t("whitening_office", 40_000, 40_000, "2回", "https://takashima-dentaloffice.com/price.html", "オフィスホワイトニング2回の料金（税込）。追加1回11,000円（税込）"),
+      t("whitening_home", 28_000, 45_000, "記載なし", "https://takashima-dentaloffice.com/price.html", "上顎のみ28,000円・上下顎45,000円（税込）。リフィル2本5,500円（税込）"),
+    ],
+  }),
+  akihabaraTaito1216({
+    id: id(321), slug: "akiyama-shika-iin-akihabara", name: "あきやま歯科医院",
+    address: "東京都台東区台東2-1-9 秋葉原デ・プレ1F-2F", walk_minutes: 10, website_url: "https://www.akiyama-dental.net/",
+    features: [],
+    catch_copy: "JR秋葉原駅から徒歩10分。ホワイトニングとマウスピース矯正に対応",
+    treatments: [
+      t("whitening_office", 28_875, 28_875, "記載なし", "https://www.akiyama-dental.net/price/", "オフィスホワイトニング（税込）"),
+      t("whitening_home", 28_875, 28_875, "記載なし", "https://www.akiyama-dental.net/price/", "マウスピース17,325円＋薬剤11,550円の合計（税込）"),
+      t("ortho_aligner", 254_100, 635_250, "記載なし", "https://www.akiyama-dental.net/price/", "マウスピース矯正 上下254,100〜635,250円（片顎127,050〜317,625円、税込）。検査料63,525円（税込）は別（矯正に進むと治療費から差し引き）"),
     ],
   }),
 ];
