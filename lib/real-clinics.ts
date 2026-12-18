@@ -117,6 +117,8 @@ const gotanda1214 = at("gotanda", "五反田駅", "品川区", "2026-12-14");
 const ueno1215 = at("ueno", "上野駅", "台東区", "2026-12-15");
 const shinagawa1216 = at("shinagawa", "品川駅", "港区", "2026-12-16");
 const akihabaraTaito1216 = at("akihabara", "秋葉原駅", "台東区", "2026-12-16");
+const uguisudani1218 = at("uguisudani", "鶯谷駅", "台東区", "2026-12-18");
+const mejiro1218 = at("mejiro", "目白駅", "豊島区", "2026-12-18");
 
 
 export const REAL_CLINICS: Clinic[] = [
@@ -3871,6 +3873,28 @@ export const REAL_CLINICS: Clinic[] = [
       t("whitening_office", 28_875, 28_875, "記載なし", "https://www.akiyama-dental.net/price/", "オフィスホワイトニング（税込）"),
       t("whitening_home", 28_875, 28_875, "記載なし", "https://www.akiyama-dental.net/price/", "マウスピース17,325円＋薬剤11,550円の合計（税込）"),
       t("ortho_aligner", 254_100, 635_250, "記載なし", "https://www.akiyama-dental.net/price/", "マウスピース矯正 上下254,100〜635,250円（片顎127,050〜317,625円、税込）。検査料63,525円（税込）は別（矯正に進むと治療費から差し引き）"),
+    ],
+  }),
+  uguisudani1218({
+    id: id(322), slug: "iriya-hiromatsu-kyosei-shika", name: "入谷ひろまつ矯正歯科クリニック",
+    address: "東京都台東区北上野2-24-9 ハイツ北上野1F", walk_minutes: 8, website_url: "https://www.hiromatsu-ortho.com/",
+    features: [],
+    catch_copy: "JR鶯谷駅南口から徒歩8分の矯正歯科",
+    treatments: [
+      t("ortho_wire", 825_000, 825_000, "記載なし", "https://www.hiromatsu-ortho.com/price/", "表側マルチブラケット装置（税込）"),
+      t("ortho_lingual", 990_000, 1_100_000, "記載なし", "https://www.hiromatsu-ortho.com/price/", "ハーフリンガル990,000円・裏側1,100,000円（税込）。セットアップ料55,000円は別"),
+      t("ortho_aligner", 935_000, 935_000, "記載なし", "https://www.hiromatsu-ortho.com/price/", "マウスピース型（インビザラインなど、税込）。セットアップ料55,000円は別"),
+      t("ortho_partial", 440_000, 440_000, "記載なし", "https://www.hiromatsu-ortho.com/price/", "限局矯正（税込）。MTM（1〜2歯）は1本77,000円"),
+    ],
+  }),
+  mejiro1218({
+    id: id(323), slug: "mejiro-motoori-shika-kyosei", name: "目白もとおり歯科・矯正歯科",
+    address: "東京都豊島区目白3-4-13 大熊ビル2F", walk_minutes: 1, website_url: "https://motoori-dc.com/",
+    features: ["access"],
+    catch_copy: "JR目白駅から徒歩30秒",
+    treatments: [
+      t("ortho_aligner", 770_000, 1_100_000, "記載なし", "https://motoori-dc.com/price.html", "マウスピース型矯正装置（インビザライン）、総額提示制（税込）。検査診断料44,000円（税込）の記載あり"),
+      t("ortho_partial", 330_000, 550_000, "記載なし", "https://motoori-dc.com/price.html", "前歯など気になる部分のみの治療（税込）。検査診断料44,000円（税込）の記載あり"),
     ],
   }),
 ];
